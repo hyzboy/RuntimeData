@@ -1,11 +1,11 @@
-# LoadScene 示例的材质数据块：每个场景网格一种颜色，行序 = TestColor[] 顺序。
+# LoadModel 示例的材质数据块：每个场景网格一种颜色，行序 = TestColor[] 顺序。
 #
 # 本文件是示例原先逐行硬编码的材质 SSBO 数据的唯一来源；示例代码只引用
-# `mtldata:file:ShaderLibrary/asset/material_data/load_scene.material_data.toml`。
+# `mtldata:file:ShaderLibrary/asset/material_data/load_model.material_data.toml`。
 # 行序 = 文件内顺序 = 池内行序（块内第 i 行 == 池行号 first + i）。
 
 schema = 1
-name = "load_scene"
+name = "load_model"
 target = "EmissiveSurface"
 
 [[rows]]
