@@ -6,3 +6,8 @@
 *.frag
 *.vert
 *.pipeline
+
+# GLTFConvert 产物（二进制资产走 CMAssetManage 包体系，不入库）
+*.model
+*.geometry
+*.mesh
