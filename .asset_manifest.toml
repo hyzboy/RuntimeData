@@ -1,0 +1,368 @@
+# ULRE 资产清单（.asset_manifest.toml）
+# 由 AssetSourceFilesystem（挂载扫描）与 AssetManifestTool（离线校验/内容哈希）维护。
+# 手改只建议改注释：id 一旦变动，所有跨资产引用都会断链。
+
+manifest_version = 1
+pack_name = "res"
+hash_algorithm = "XXH3-128"
+updated_at = 1793969349
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657219"
+type = "geo"
+path = "geo/ground_grid"
+file = "geo/ground_grid.geo.toml"
+size = 265
+mtime = 134378457863888548
+hash = "f31d74187ae5c2bd4865dcc65d3967f8"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac165721a"
+type = "geo"
+path = "geo/presets/axis"
+file = "geo/presets/axis.geo.toml"
+size = 84
+mtime = 134379337261571695
+hash = "75f980a15167bf98e137baaebd0ca3ce"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac165721b"
+type = "geo"
+path = "geo/presets/bounding_box"
+file = "geo/presets/bounding_box.geo.toml"
+size = 117
+mtime = 134378457863888548
+hash = "abdc91516f193ea3d26c337a997f43a0"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac165721c"
+type = "geo"
+path = "geo/presets/capsule"
+file = "geo/presets/capsule.geo.toml"
+size = 146
+mtime = 134378457863888548
+hash = "6d10c4ec5dbb6c34f5ce20a594a1f4c1"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac165721d"
+type = "geo"
+path = "geo/presets/cone"
+file = "geo/presets/cone.geo.toml"
+size = 137
+mtime = 134378457863888548
+hash = "8d83cf921ecda88e4ceccccebfb81a23"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac165721e"
+type = "geo"
+path = "geo/presets/cone_low"
+file = "geo/presets/cone_low.geo.toml"
+size = 141
+mtime = 134378457863888548
+hash = "c31030816d39027ca77e536e25c92af1"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac165721f"
+type = "geo"
+path = "geo/presets/cube"
+file = "geo/presets/cube.geo.toml"
+size = 143
+mtime = 134378457863888548
+hash = "5bda8568887634fbd940f4b0a397f25d"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657220"
+type = "geo"
+path = "geo/presets/cube_2x2x2"
+file = "geo/presets/cube_2x2x2.geo.toml"
+size = 149
+mtime = 134378457863888548
+hash = "be6fd500e095c851005c01a12a1facf5"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657221"
+type = "geo"
+path = "geo/presets/cube_2x3x4"
+file = "geo/presets/cube_2x3x4.geo.toml"
+size = 149
+mtime = 134378457863888548
+hash = "bfc1e898af9e2db0606180d603347985"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657222"
+type = "geo"
+path = "geo/presets/cylinder"
+file = "geo/presets/cylinder.geo.toml"
+size = 137
+mtime = 134378457863888548
+hash = "95d81ed0c5638ce3c2962a8745afcfee"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657223"
+type = "geo"
+path = "geo/presets/cylinder_big"
+file = "geo/presets/cylinder_big.geo.toml"
+size = 143
+mtime = 134378457863888548
+hash = "bedc3108aed5d76de3c93b1ea8045e21"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657224"
+type = "geo"
+path = "geo/presets/cylinder_thin"
+file = "geo/presets/cylinder_thin.geo.toml"
+size = 142
+mtime = 134378457863888548
+hash = "7ebf930be91d14826be48e3b87dc829b"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657225"
+type = "geo"
+path = "geo/presets/dome_64"
+file = "geo/presets/dome_64.geo.toml"
+size = 95
+mtime = 134378457863888548
+hash = "2252d3c4d1bf084381606ab92b6356e6"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657226"
+type = "geo"
+path = "geo/presets/frustum"
+file = "geo/presets/frustum.geo.toml"
+size = 154
+mtime = 134378457863888548
+hash = "939a46f5ab10397f141fc66b8c246d78"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657227"
+type = "geo"
+path = "geo/presets/hex_sphere"
+file = "geo/presets/hex_sphere.geo.toml"
+size = 129
+mtime = 134378457863888548
+hash = "0af74c426534a49a27bc4de90973d683"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657228"
+type = "geo"
+path = "geo/presets/hex_sphere_far"
+file = "geo/presets/hex_sphere_far.geo.toml"
+size = 133
+mtime = 134378457863888548
+hash = "388f996d5e255693f8369b32ec410e7f"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657229"
+type = "geo"
+path = "geo/presets/hex_sphere_sky"
+file = "geo/presets/hex_sphere_sky.geo.toml"
+size = 135
+mtime = 134378457863888548
+hash = "dbcb1fa5a2dd756006823e5e990665fa"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac165722a"
+type = "geo"
+path = "geo/presets/hollow_cylinder"
+file = "geo/presets/hollow_cylinder.geo.toml"
+size = 184
+mtime = 134378457863888548
+hash = "962f47bf04ed38565575e5a99cc9a004"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac165722b"
+type = "geo"
+path = "geo/presets/hollow_cylinder_big"
+file = "geo/presets/hollow_cylinder_big.geo.toml"
+size = 190
+mtime = 134378457863888548
+hash = "96690aaeade8ec5089e9e462e0009f32"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac165722c"
+type = "geo"
+path = "geo/presets/plane_grid"
+file = "geo/presets/plane_grid.geo.toml"
+size = 156
+mtime = 134379337261571695
+hash = "4016c6f9b63eb20a303a711df611bad6"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac165722d"
+type = "geo"
+path = "geo/presets/plane_grid_lod"
+file = "geo/presets/plane_grid_lod.geo.toml"
+size = 190
+mtime = 134378457863908566
+hash = "d21db24a569399e0b12db7d8fe97a8aa"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac165722e"
+type = "geo"
+path = "geo/presets/plane_grid_pick"
+file = "geo/presets/plane_grid_pick.geo.toml"
+size = 191
+mtime = 134378457863908566
+hash = "d7c5f6b65a4aee21ff1198367775590e"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac165722f"
+type = "geo"
+path = "geo/presets/plane_square"
+file = "geo/presets/plane_square.geo.toml"
+size = 103
+mtime = 134378457863908566
+hash = "52796360462d1b773817db3da3b699dd"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657230"
+type = "geo"
+path = "geo/presets/quad"
+file = "geo/presets/quad.geo.toml"
+size = 173
+mtime = 134379337261571695
+hash = "68e8cb3b479a66ed1386008dadc2a51c"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657231"
+type = "geo"
+path = "geo/presets/sphere_12"
+file = "geo/presets/sphere_12.geo.toml"
+size = 101
+mtime = 134378457863908566
+hash = "0bac52c47bc5ebc99edc0f1dfe01ff52"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657232"
+type = "geo"
+path = "geo/presets/sphere_24"
+file = "geo/presets/sphere_24.geo.toml"
+size = 101
+mtime = 134378457863908566
+hash = "9231e87e93d7cf94dea05406a81484b7"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657233"
+type = "geo"
+path = "geo/presets/sphere_48"
+file = "geo/presets/sphere_48.geo.toml"
+size = 101
+mtime = 134378457863908566
+hash = "526fc769dada4cc0271337cfb69d1e06"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657234"
+type = "geo"
+path = "geo/presets/sphere_64"
+file = "geo/presets/sphere_64.geo.toml"
+size = 101
+mtime = 134378457863908566
+hash = "1691aa9edcca59d84af138e79d9e74c8"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657235"
+type = "geo"
+path = "geo/presets/tapered_capsule"
+file = "geo/presets/tapered_capsule.geo.toml"
+size = 195
+mtime = 134378457863908566
+hash = "b08e2f67b55ae4bd105ad5a374637fef"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657236"
+type = "geo"
+path = "geo/presets/tapered_capsule_wide"
+file = "geo/presets/tapered_capsule_wide.geo.toml"
+size = 201
+mtime = 134378457863908566
+hash = "738643c2e3d20c1d4cc7fa7f66fd482b"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657237"
+type = "geo"
+path = "geo/presets/torus"
+file = "geo/presets/torus.geo.toml"
+size = 150
+mtime = 134378457863908566
+hash = "11a3f3fa15a44425ecdd0de54260ae15"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657238"
+type = "geo"
+path = "geo/presets/torus_low"
+file = "geo/presets/torus_low.geo.toml"
+size = 152
+mtime = 134378457863908566
+hash = "2e40b73f929d640ca213c33a1212b375"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657239"
+type = "geo"
+path = "geo/presets/torus_ring"
+file = "geo/presets/torus_ring.geo.toml"
+size = 154
+mtime = 134378457863908566
+hash = "4e88012257a623459501f1b929017982"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac165723a"
+type = "geo"
+path = "geo/presets/torus_small"
+file = "geo/presets/torus_small.geo.toml"
+size = 154
+mtime = 134378457863908566
+hash = "5840af918c9445ba9ae5c20d4ced9d75"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac165723b"
+type = "geo"
+path = "geo/unit_cube"
+file = "geo/unit_cube.geo.toml"
+size = 265
+mtime = 134378457863908566
+hash = "7f8b22c07c487fd82df6d5afe8dcafef"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac165723c"
+type = "geo"
+path = "geo/unit_sphere"
+file = "geo/unit_sphere.geo.toml"
+size = 233
+mtime = 134378457863908566
+hash = "9212ef11e728b9337cf5aced2e1ae1a3"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac165723d"
+type = "geo"
+path = "geo/vulkan_logo"
+file = "geo/vulkan_logo.geo.toml"
+size = 330
+mtime = 134378457863908566
+hash = "e38632e2179a6b5b9c6f19e8e3e930bc"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657216"
+type = "model"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.model"
+size = 14410269
+mtime = 134384542552608425
+hash = "8b9d3371de5db4a28893cdafe6691f19"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657217"
+type = "model"
+path = "DamagedHelmet.StaticMesh/DamagedHelmet"
+file = "DamagedHelmet.StaticMesh/DamagedHelmet.model"
+size = 448565
+mtime = 134384543093091612
+hash = "39c4ff5a871133c9fd9f44f4603c0334"
+
+[[assets]]
+id = "01a1b0e7e1f67f6e9ac9c08ac1657218"
+type = "model"
+path = "FlightHelmet.StaticMesh/FlightHelmet"
+file = "FlightHelmet.StaticMesh/FlightHelmet.model"
+size = 2137813
+mtime = 134384544450113200
+hash = "af64cfc3c4ca2c1cb0ae31c32ac1deb7"

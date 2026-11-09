@@ -1,0 +1,51 @@
+{
+    "doubleSided": true,
+    "images": [
+        {
+            "file": "scene.image.0.bin"
+        },
+        {
+            "file": "scene.image.1.bin"
+        },
+        {
+            "file": "scene.image.2.bin"
+        }
+    ],
+    "name": "Vulkan",
+    "normalTexture": {
+        "texture": 2
+    },
+    "occlusionTexture": {
+        "texture": 1
+    },
+    "pbrMetallicRoughness": {
+        "baseColorTexture": {
+            "texture": 0
+        },
+        "metallicRoughnessTexture": {
+            "texture": 1
+        }
+    },
+    "samplers": [
+        {
+            "magFilter": "LINEAR",
+            "minFilter": "LINEAR_MIPMAP_LINEAR",
+            "wrapS": "REPEAT",
+            "wrapT": "REPEAT"
+        }
+    ],
+    "textures": [
+        {
+            "sampler": 0
+        },
+        {
+            "image": 1,
+            "sampler": 0
+        },
+        {
+            "image": 2,
+            "sampler": 0
+        }
+    ],
+    "type": "PBR"
+}

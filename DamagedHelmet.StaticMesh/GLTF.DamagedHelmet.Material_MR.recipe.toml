@@ -20,7 +20,7 @@ auto_mipmaps = true
 
 [[textures]]
 name = "orm"
-asset = "DamagedHelmet.image.1.MetallicRoughness.Tex2D"
+asset = "DamagedHelmet.ORM.Tex2D"
 auto_mipmaps = true
 
 [[textures]]
