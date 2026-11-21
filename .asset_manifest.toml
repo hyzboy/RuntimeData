@@ -5,7 +5,183 @@
 manifest_version = 1
 pack_name = "res"
 hash_algorithm = "XXH3-128"
-updated_at = 1793969349
+updated_at = 1794278293
+
+[[assets]]
+id = "01a1c351ff1c75fcabcf99e84fa27699"
+type = "geo"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.0"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.0.geometry"
+size = 1010986
+mtime = 134384539414775918
+
+[[assets]]
+id = "01a1c351ff1c75fcabcf99e84fa2769a"
+type = "geo"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.1"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.1.geometry"
+size = 1010986
+mtime = 134384539414868420
+
+[[assets]]
+id = "01a1c351ff1c75fcabcf99e84fa2769b"
+type = "geo"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.10"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.10.geometry"
+size = 813730
+mtime = 134384539415865307
+
+[[assets]]
+id = "01a1c351ff1d7bf5a2250a6bed9ba692"
+type = "geo"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.11"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.11.geometry"
+size = 250348
+mtime = 134384539415865307
+
+[[assets]]
+id = "01a1c351ff1d7bf5a2250a6bed9ba693"
+type = "geo"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.12"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.12.geometry"
+size = 250348
+mtime = 134384539415865307
+
+[[assets]]
+id = "01a1c351ff1d7bf5a2250a6bed9ba694"
+type = "geo"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.13"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.13.geometry"
+size = 1660006
+mtime = 134384539416088030
+
+[[assets]]
+id = "01a1c351ff1d7bf5a2250a6bed9ba695"
+type = "geo"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.14"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.14.geometry"
+size = 1660006
+mtime = 134384539416238481
+
+[[assets]]
+id = "01a1c351ff1e7beb9d8e3f7e67a8e718"
+type = "geo"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.2"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.2.geometry"
+size = 790546
+mtime = 134384539414965668
+
+[[assets]]
+id = "01a1c351ff1e7beb9d8e3f7e67a8e719"
+type = "geo"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.3"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.3.geometry"
+size = 790546
+mtime = 134384539414992722
+
+[[assets]]
+id = "01a1c351ff1e7beb9d8e3f7e67a8e71a"
+type = "geo"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.4"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.4.geometry"
+size = 3182902
+mtime = 134384539415467473
+
+[[assets]]
+id = "01a1c351ff1f7d8eb16c0ed8b4d8f8aa"
+type = "geo"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.5"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.5.geometry"
+size = 47902
+mtime = 134384539415467473
+
+[[assets]]
+id = "01a1c351ff1f7d8eb16c0ed8b4d8f8ab"
+type = "geo"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.6"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.6.geometry"
+size = 1034320
+mtime = 134384539415567355
+
+[[assets]]
+id = "01a1c351ff207d33a081b04a07269878"
+type = "geo"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.7"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.7.geometry"
+size = 47902
+mtime = 134384539415567355
+
+[[assets]]
+id = "01a1c351ff207d33a081b04a07269879"
+type = "geo"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.8"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.8.geometry"
+size = 1034320
+mtime = 134384539415663964
+
+[[assets]]
+id = "01a1c351ff217202a5c6eaa06adfc7fd"
+type = "geo"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.9"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.9.geometry"
+size = 813730
+mtime = 134384539415763756
+
+[[assets]]
+id = "01a1c351ff307bdea43480f89a5ff8f5"
+type = "geo"
+path = "DamagedHelmet.StaticMesh/DamagedHelmet"
+file = "DamagedHelmet.StaticMesh/DamagedHelmet.geometry"
+size = 447742
+mtime = 134384542553022240
+
+[[assets]]
+id = "01a1c351ff3375f5bcde81410be1710d"
+type = "geo"
+path = "FlightHelmet.StaticMesh/FlightHelmet.0"
+file = "FlightHelmet.StaticMesh/FlightHelmet.0.geometry"
+size = 424966
+mtime = 134384543093574371
+
+[[assets]]
+id = "01a1c351ff3375f5bcde81410be1710e"
+type = "geo"
+path = "FlightHelmet.StaticMesh/FlightHelmet.1"
+file = "FlightHelmet.StaticMesh/FlightHelmet.1.geometry"
+size = 535930
+mtime = 134384543093634546
+
+[[assets]]
+id = "01a1c351ff3375f5bcde81410be1710f"
+type = "geo"
+path = "FlightHelmet.StaticMesh/FlightHelmet.2"
+file = "FlightHelmet.StaticMesh/FlightHelmet.2.geometry"
+size = 182110
+mtime = 134384543093659696
+
+[[assets]]
+id = "01a1c351ff3375f5bcde81410be17110"
+type = "geo"
+path = "FlightHelmet.StaticMesh/FlightHelmet.3"
+file = "FlightHelmet.StaticMesh/FlightHelmet.3.geometry"
+size = 486910
+mtime = 134384543093720187
+
+[[assets]]
+id = "01a1c351ff347bbcbe07730398c2bf23"
+type = "geo"
+path = "FlightHelmet.StaticMesh/FlightHelmet.4"
+file = "FlightHelmet.StaticMesh/FlightHelmet.4.geometry"
+size = 488674
+mtime = 134384543093775415
+
+[[assets]]
+id = "01a1c351ff347bbcbe07730398c2bf24"
+type = "geo"
+path = "FlightHelmet.StaticMesh/FlightHelmet.5"
+file = "FlightHelmet.StaticMesh/FlightHelmet.5.geometry"
+size = 16990
+mtime = 134384543093790452
 
 [[assets]]
 id = "01a1b0e7e1f67f6e9ac9c08ac1657219"
@@ -341,6 +517,30 @@ mtime = 134378457863908566
 hash = "e38632e2179a6b5b9c6f19e8e3e930bc"
 
 [[assets]]
+id = "01a1c351ff637e748312fe99b8a6ef29"
+type = "geo"
+path = "model/MedievalVillage/Balcony_Cross_Corner"
+file = "model/MedievalVillage/Balcony_Cross_Corner.geometry"
+size = 49470
+mtime = 134047691834326876
+
+[[assets]]
+id = "01a1c351ff637e748312fe99b8a6ef2a"
+type = "geo"
+path = "model/MedievalVillage/Roof_Tower_RoundTiles"
+file = "model/MedievalVillage/Roof_Tower_RoundTiles.geometry"
+size = 845439
+mtime = 134047699526349920
+
+[[assets]]
+id = "01a1c351ff6470b0b5f0be26cd5fcd0e"
+type = "geo"
+path = "model/vulkan_logo/scene.StaticMesh/scene"
+file = "model/vulkan_logo/scene.StaticMesh/scene.geometry"
+size = 244366
+mtime = 134342255330629259
+
+[[assets]]
 id = "01a1b0e7e1f67f6e9ac9c08ac1657216"
 type = "model"
 path = "ABeautifulGame.StaticMesh/ABeautifulGame"
@@ -366,3 +566,1851 @@ file = "FlightHelmet.StaticMesh/FlightHelmet.model"
 size = 2137813
 mtime = 134384544450113200
 hash = "af64cfc3c4ca2c1cb0ae31c32ac1deb7"
+
+[[assets]]
+id = "01a1c351ff29788e9e597fa7e4fe038e"
+type = "mtldata"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.material_data.toml"
+size = 1559
+mtime = 134384539414667090
+
+[[assets]]
+id = "01a1c351ff307bdea43480f89a5ff8f4"
+type = "mtldata"
+path = "ABeautifulGame.StaticMesh/load_model"
+file = "ABeautifulGame.StaticMesh/load_model.material_data.toml"
+size = 931
+mtime = 134384582246867092
+
+[[assets]]
+id = "01a1c351ff3170a5a81f3c98ec194875"
+type = "mtldata"
+path = "DamagedHelmet.StaticMesh/DamagedHelmet"
+file = "DamagedHelmet.StaticMesh/DamagedHelmet.material_data.toml"
+size = 236
+mtime = 134384542552945251
+
+[[assets]]
+id = "01a1c351ff3871f28a8b016fca81606d"
+type = "mtldata"
+path = "FlightHelmet.StaticMesh/FlightHelmet"
+file = "FlightHelmet.StaticMesh/FlightHelmet.material_data.toml"
+size = 705
+mtime = 134384543093523347
+
+[[assets]]
+id = "01a1c351ff6572458006b81fcaaeda5d"
+type = "prim"
+path = "primitive/ground_grid_debug"
+file = "primitive/ground_grid_debug.primitive.toml"
+size = 415
+mtime = 134378457863908566
+
+[[assets]]
+id = "01a1c351ff6572458006b81fcaaeda5e"
+type = "prim"
+path = "primitive/pbr_sphere"
+file = "primitive/pbr_sphere.primitive.toml"
+size = 337
+mtime = 134378457863908566
+
+[[assets]]
+id = "01a1c351ff2b778098558ab6fae0e0af"
+type = "rcp"
+path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Bishop_Black"
+file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Bishop_Black.recipe.toml"
+size = 463
+mtime = 134384539414667090
+
+[[assets]]
+id = "01a1c351ff2b778098558ab6fae0e0b0"
+type = "rcp"
+path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Bishop_White"
+file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Bishop_White.recipe.toml"
+size = 453
+mtime = 134384539414667090
+
+[[assets]]
+id = "01a1c351ff2c70febec727373100e6a3"
+type = "rcp"
+path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Castle_Black"
+file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Castle_Black.recipe.toml"
+size = 465
+mtime = 134384539414636707
+
+[[assets]]
+id = "01a1c351ff2c70febec727373100e6a4"
+type = "rcp"
+path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Castle_White"
+file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Castle_White.recipe.toml"
+size = 466
+mtime = 134384539414636707
+
+[[assets]]
+id = "01a1c351ff2c70febec727373100e6a5"
+type = "rcp"
+path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Chessboard"
+file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Chessboard.recipe.toml"
+size = 461
+mtime = 134384539414636707
+
+[[assets]]
+id = "01a1c351ff2d73548835349274f48124"
+type = "rcp"
+path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.King_Black"
+file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.King_Black.recipe.toml"
+size = 458
+mtime = 134384539414636707
+
+[[assets]]
+id = "01a1c351ff2d73548835349274f48125"
+type = "rcp"
+path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.King_White"
+file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.King_White.recipe.toml"
+size = 460
+mtime = 134384539414636707
+
+[[assets]]
+id = "01a1c351ff2d73548835349274f48126"
+type = "rcp"
+path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Knight_Black"
+file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Knight_Black.recipe.toml"
+size = 466
+mtime = 134384539414636707
+
+[[assets]]
+id = "01a1c351ff2d73548835349274f48127"
+type = "rcp"
+path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Knight_White"
+file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Knight_White.recipe.toml"
+size = 466
+mtime = 134384539414636707
+
+[[assets]]
+id = "01a1c351ff2e7b2d9c3a7adfeca21ea1"
+type = "rcp"
+path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Pawn_Body_Black"
+file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Pawn_Body_Black.recipe.toml"
+size = 471
+mtime = 134384539414636707
+
+[[assets]]
+id = "01a1c351ff2e7b2d9c3a7adfeca21ea2"
+type = "rcp"
+path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Pawn_Body_White"
+file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Pawn_Body_White.recipe.toml"
+size = 471
+mtime = 134384539414636707
+
+[[assets]]
+id = "01a1c351ff2f79fc9bef586fba9262be"
+type = "rcp"
+path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Pawn_Top_Black"
+file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Pawn_Top_Black.recipe.toml"
+size = 365
+mtime = 134384539414636707
+
+[[assets]]
+id = "01a1c351ff2f79fc9bef586fba9262bf"
+type = "rcp"
+path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Pawn_Top_White"
+file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Pawn_Top_White.recipe.toml"
+size = 365
+mtime = 134384539414636707
+
+[[assets]]
+id = "01a1c351ff2f79fc9bef586fba9262c0"
+type = "rcp"
+path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Queen_Black"
+file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Queen_Black.recipe.toml"
+size = 463
+mtime = 134384539414636707
+
+[[assets]]
+id = "01a1c351ff307bdea43480f89a5ff8f3"
+type = "rcp"
+path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Queen_White"
+file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Queen_White.recipe.toml"
+size = 463
+mtime = 134384539414636707
+
+[[assets]]
+id = "01a1c351ff327c0b96a667bb20707528"
+type = "rcp"
+path = "DamagedHelmet.StaticMesh/GLTF.DamagedHelmet.Material_MR"
+file = "DamagedHelmet.StaticMesh/GLTF.DamagedHelmet.Material_MR.recipe.toml"
+size = 791
+mtime = 134384654756155705
+
+[[assets]]
+id = "01a1c351ff3871f28a8b016fca81606e"
+type = "rcp"
+path = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.GlassPlasticMat"
+file = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.GlassPlasticMat.recipe.toml"
+size = 460
+mtime = 134384543093523347
+
+[[assets]]
+id = "01a1c351ff397967b2515a61f20840cd"
+type = "rcp"
+path = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.HoseMat"
+file = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.HoseMat.recipe.toml"
+size = 437
+mtime = 134384543093523347
+
+[[assets]]
+id = "01a1c351ff397967b2515a61f20840ce"
+type = "rcp"
+path = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.LeatherPartsMat"
+file = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.LeatherPartsMat.recipe.toml"
+size = 462
+mtime = 134384543093523347
+
+[[assets]]
+id = "01a1c351ff397967b2515a61f20840cf"
+type = "rcp"
+path = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.LensesMat"
+file = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.LensesMat.recipe.toml"
+size = 451
+mtime = 134384543093523347
+
+[[assets]]
+id = "01a1c351ff397967b2515a61f20840d0"
+type = "rcp"
+path = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.MetalPartsMat"
+file = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.MetalPartsMat.recipe.toml"
+size = 456
+mtime = 134384543093523347
+
+[[assets]]
+id = "01a1c351ff3a714c94efdfabf52ebe88"
+type = "rcp"
+path = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.RubberWoodMat"
+file = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.RubberWoodMat.recipe.toml"
+size = 449
+mtime = 134384543093523347
+
+[[assets]]
+id = "01a1c351ff217202a5c6eaa06adfc7fe"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.0.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.0.Tex2D"
+size = 5592432
+mtime = 134384539545865533
+
+[[assets]]
+id = "01a1c351ff217202a5c6eaa06adfc7ff"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.1.Normal.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.1.Normal.Tex2D"
+size = 5592432
+mtime = 134384539548467782
+
+[[assets]]
+id = "01a1c351ff217202a5c6eaa06adfc800"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.10.Normal.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.10.Normal.Tex2D"
+size = 5592432
+mtime = 134384540348179598
+
+[[assets]]
+id = "01a1c351ff227aa58b1842a62bf2b914"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.11.MetallicRoughness.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.11.MetallicRoughness.Tex2D"
+size = 5592432
+mtime = 134384540481865968
+
+[[assets]]
+id = "01a1c351ff227aa58b1842a62bf2b915"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.12.BaseColor.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.12.BaseColor.Tex2D"
+size = 5592432
+mtime = 134384540610965783
+
+[[assets]]
+id = "01a1c351ff227aa58b1842a62bf2b916"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.13.Normal.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.13.Normal.Tex2D"
+size = 5592432
+mtime = 134384540613727263
+
+[[assets]]
+id = "01a1c351ff237f4fb23c48f7077fdf30"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.14.MetallicRoughness.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.14.MetallicRoughness.Tex2D"
+size = 5592432
+mtime = 134384540745675082
+
+[[assets]]
+id = "01a1c351ff237f4fb23c48f7077fdf31"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.15.BaseColor.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.15.BaseColor.Tex2D"
+size = 5592432
+mtime = 134384540888494092
+
+[[assets]]
+id = "01a1c351ff237f4fb23c48f7077fdf32"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.16.Normal.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.16.Normal.Tex2D"
+size = 5592432
+mtime = 134384540891250899
+
+[[assets]]
+id = "01a1c351ff237f4fb23c48f7077fdf33"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.17.MetallicRoughness.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.17.MetallicRoughness.Tex2D"
+size = 5592432
+mtime = 134384541033129766
+
+[[assets]]
+id = "01a1c351ff237f4fb23c48f7077fdf34"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.18.BaseColor.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.18.BaseColor.Tex2D"
+size = 5592432
+mtime = 134384541166794178
+
+[[assets]]
+id = "01a1c351ff2478eabe7193469f469859"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.19.Normal.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.19.Normal.Tex2D"
+size = 5592432
+mtime = 134384541169161240
+
+[[assets]]
+id = "01a1c351ff2478eabe7193469f46985a"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.2.MetallicRoughness.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.2.MetallicRoughness.Tex2D"
+size = 5592432
+mtime = 134384539680265373
+
+[[assets]]
+id = "01a1c351ff2478eabe7193469f46985b"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.20.MetallicRoughness.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.20.MetallicRoughness.Tex2D"
+size = 5592432
+mtime = 134384541309164548
+
+[[assets]]
+id = "01a1c351ff2478eabe7193469f46985c"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.21.Normal.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.21.Normal.Tex2D"
+size = 5592432
+mtime = 134384541311847801
+
+[[assets]]
+id = "01a1c351ff2575f88b00a19680efdf34"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.22.MetallicRoughness.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.22.MetallicRoughness.Tex2D"
+size = 5592432
+mtime = 134384541449038307
+
+[[assets]]
+id = "01a1c351ff2575f88b00a19680efdf35"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.23.BaseColor.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.23.BaseColor.Tex2D"
+size = 5592432
+mtime = 134384541583974757
+
+[[assets]]
+id = "01a1c351ff2575f88b00a19680efdf36"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.24.BaseColor.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.24.BaseColor.Tex2D"
+size = 5592432
+mtime = 134384541723326713
+
+[[assets]]
+id = "01a1c351ff2575f88b00a19680efdf37"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.25.BaseColor.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.25.BaseColor.Tex2D"
+size = 5592432
+mtime = 134384541856476639
+
+[[assets]]
+id = "01a1c351ff2575f88b00a19680efdf38"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.26.Normal.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.26.Normal.Tex2D"
+size = 5592432
+mtime = 134384541859105064
+
+[[assets]]
+id = "01a1c351ff2672d992f46e50fe642f00"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.27.MetallicRoughness.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.27.MetallicRoughness.Tex2D"
+size = 5592432
+mtime = 134384541998993783
+
+[[assets]]
+id = "01a1c351ff2672d992f46e50fe642f01"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.28.BaseColor.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.28.BaseColor.Tex2D"
+size = 5592432
+mtime = 134384542132606263
+
+[[assets]]
+id = "01a1c351ff2672d992f46e50fe642f02"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.29.BaseColor.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.29.BaseColor.Tex2D"
+size = 5592432
+mtime = 134384542267247896
+
+[[assets]]
+id = "01a1c351ff2672d992f46e50fe642f03"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.3.BaseColor.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.3.BaseColor.Tex2D"
+size = 5592432
+mtime = 134384539810186879
+
+[[assets]]
+id = "01a1c351ff277fdda2824415990051dc"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.30.Normal.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.30.Normal.Tex2D"
+size = 5592432
+mtime = 134384542269774683
+
+[[assets]]
+id = "01a1c351ff277fdda2824415990051dd"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.31.MetallicRoughness.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.31.MetallicRoughness.Tex2D"
+size = 5592432
+mtime = 134384542409706398
+
+[[assets]]
+id = "01a1c351ff277fdda2824415990051de"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.32.BaseColor.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.32.BaseColor.Tex2D"
+size = 5592432
+mtime = 134384542544774477
+
+[[assets]]
+id = "01a1c351ff277fdda2824415990051df"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.4.Normal.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.4.Normal.Tex2D"
+size = 5592432
+mtime = 134384539813183538
+
+[[assets]]
+id = "01a1c351ff287be7a340c64b9299a216"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.5.MetallicRoughness.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.5.MetallicRoughness.Tex2D"
+size = 5592432
+mtime = 134384539944264168
+
+[[assets]]
+id = "01a1c351ff287be7a340c64b9299a217"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.6.BaseColor.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.6.BaseColor.Tex2D"
+size = 5592432
+mtime = 134384540073610847
+
+[[assets]]
+id = "01a1c351ff287be7a340c64b9299a218"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.7.Normal.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.7.Normal.Tex2D"
+size = 5592432
+mtime = 134384540076209014
+
+[[assets]]
+id = "01a1c351ff287be7a340c64b9299a219"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.8.MetallicRoughness.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.8.MetallicRoughness.Tex2D"
+size = 5592432
+mtime = 134384540208514904
+
+[[assets]]
+id = "01a1c351ff29788e9e597fa7e4fe038d"
+type = "tex"
+path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.9.BaseColor.Tex2D"
+file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.9.BaseColor.Tex2D"
+size = 5592432
+mtime = 134384540345525255
+
+[[assets]]
+id = "01a1c351ff327c0b96a667bb20707527"
+type = "tex"
+path = "DamagedHelmet.StaticMesh/DamagedHelmet.ORM.Tex2D"
+file = "DamagedHelmet.StaticMesh/DamagedHelmet.ORM.Tex2D"
+size = 5592432
+mtime = 134384654673920994
+
+[[assets]]
+id = "01a1c351ff307bdea43480f89a5ff8f6"
+type = "tex"
+path = "DamagedHelmet.StaticMesh/DamagedHelmet.image.0.Tex2D"
+file = "DamagedHelmet.StaticMesh/DamagedHelmet.image.0.Tex2D"
+size = 5592432
+mtime = 134384542687304515
+
+[[assets]]
+id = "01a1c351ff3170a5a81f3c98ec194871"
+type = "tex"
+path = "DamagedHelmet.StaticMesh/DamagedHelmet.image.1.MetallicRoughness.Tex2D"
+file = "DamagedHelmet.StaticMesh/DamagedHelmet.image.1.MetallicRoughness.Tex2D"
+size = 5592432
+mtime = 134384542832963773
+
+[[assets]]
+id = "01a1c351ff3170a5a81f3c98ec194872"
+type = "tex"
+path = "DamagedHelmet.StaticMesh/DamagedHelmet.image.2.Emissive.Tex2D"
+file = "DamagedHelmet.StaticMesh/DamagedHelmet.image.2.Emissive.Tex2D"
+size = 5592432
+mtime = 134384542961619389
+
+[[assets]]
+id = "01a1c351ff3170a5a81f3c98ec194873"
+type = "tex"
+path = "DamagedHelmet.StaticMesh/DamagedHelmet.image.3.Occlusion.Tex2D"
+file = "DamagedHelmet.StaticMesh/DamagedHelmet.image.3.Occlusion.Tex2D"
+size = 5592432
+mtime = 134384543090619046
+
+[[assets]]
+id = "01a1c351ff3170a5a81f3c98ec194874"
+type = "tex"
+path = "DamagedHelmet.StaticMesh/DamagedHelmet.image.4.Normal.Tex2D"
+file = "DamagedHelmet.StaticMesh/DamagedHelmet.image.4.Normal.Tex2D"
+size = 5592432
+mtime = 134384543092904667
+
+[[assets]]
+id = "01a1c351ff347bbcbe07730398c2bf25"
+type = "tex"
+path = "FlightHelmet.StaticMesh/FlightHelmet.image.0.Tex2D"
+file = "FlightHelmet.StaticMesh/FlightHelmet.image.0.Tex2D"
+size = 5592432
+mtime = 134384543229806451
+
+[[assets]]
+id = "01a1c351ff347bbcbe07730398c2bf26"
+type = "tex"
+path = "FlightHelmet.StaticMesh/FlightHelmet.image.1.MetallicRoughness.Tex2D"
+file = "FlightHelmet.StaticMesh/FlightHelmet.image.1.MetallicRoughness.Tex2D"
+size = 5592432
+mtime = 134384543386436302
+
+[[assets]]
+id = "01a1c351ff3574afbd166bd7529c205f"
+type = "tex"
+path = "FlightHelmet.StaticMesh/FlightHelmet.image.10.MetallicRoughness.Tex2D"
+file = "FlightHelmet.StaticMesh/FlightHelmet.image.10.MetallicRoughness.Tex2D"
+size = 5592432
+mtime = 134384544243432397
+
+[[assets]]
+id = "01a1c351ff3574afbd166bd7529c2060"
+type = "tex"
+path = "FlightHelmet.StaticMesh/FlightHelmet.image.11.BaseColor.Tex2D"
+file = "FlightHelmet.StaticMesh/FlightHelmet.image.11.BaseColor.Tex2D"
+size = 5592432
+mtime = 134384544377090372
+
+[[assets]]
+id = "01a1c351ff3574afbd166bd7529c2061"
+type = "tex"
+path = "FlightHelmet.StaticMesh/FlightHelmet.image.12.Normal.Tex2D"
+file = "FlightHelmet.StaticMesh/FlightHelmet.image.12.Normal.Tex2D"
+size = 1398128
+mtime = 134384544377932196
+
+[[assets]]
+id = "01a1c351ff3574afbd166bd7529c2062"
+type = "tex"
+path = "FlightHelmet.StaticMesh/FlightHelmet.image.13.MetallicRoughness.Tex2D"
+file = "FlightHelmet.StaticMesh/FlightHelmet.image.13.MetallicRoughness.Tex2D"
+size = 1398128
+mtime = 134384544415104974
+
+[[assets]]
+id = "01a1c351ff3574afbd166bd7529c2063"
+type = "tex"
+path = "FlightHelmet.StaticMesh/FlightHelmet.image.14.BaseColor.Tex2D"
+file = "FlightHelmet.StaticMesh/FlightHelmet.image.14.BaseColor.Tex2D"
+size = 1398128
+mtime = 134384544449543798
+
+[[assets]]
+id = "01a1c351ff3672a1ba653f11245b1004"
+type = "tex"
+path = "FlightHelmet.StaticMesh/FlightHelmet.image.2.BaseColor.Tex2D"
+file = "FlightHelmet.StaticMesh/FlightHelmet.image.2.BaseColor.Tex2D"
+size = 5592432
+mtime = 134384543524161729
+
+[[assets]]
+id = "01a1c351ff3672a1ba653f11245b1005"
+type = "tex"
+path = "FlightHelmet.StaticMesh/FlightHelmet.image.3.Normal.Tex2D"
+file = "FlightHelmet.StaticMesh/FlightHelmet.image.3.Normal.Tex2D"
+size = 5592432
+mtime = 134384543526859741
+
+[[assets]]
+id = "01a1c351ff3672a1ba653f11245b1006"
+type = "tex"
+path = "FlightHelmet.StaticMesh/FlightHelmet.image.4.MetallicRoughness.Tex2D"
+file = "FlightHelmet.StaticMesh/FlightHelmet.image.4.MetallicRoughness.Tex2D"
+size = 5592432
+mtime = 134384543677694103
+
+[[assets]]
+id = "01a1c351ff3672a1ba653f11245b1007"
+type = "tex"
+path = "FlightHelmet.StaticMesh/FlightHelmet.image.5.BaseColor.Tex2D"
+file = "FlightHelmet.StaticMesh/FlightHelmet.image.5.BaseColor.Tex2D"
+size = 5592432
+mtime = 134384543810576188
+
+[[assets]]
+id = "01a1c351ff377f1fa8bc8282730dfd99"
+type = "tex"
+path = "FlightHelmet.StaticMesh/FlightHelmet.image.6.Normal.Tex2D"
+file = "FlightHelmet.StaticMesh/FlightHelmet.image.6.Normal.Tex2D"
+size = 5592432
+mtime = 134384543813329190
+
+[[assets]]
+id = "01a1c351ff377f1fa8bc8282730dfd9a"
+type = "tex"
+path = "FlightHelmet.StaticMesh/FlightHelmet.image.7.MetallicRoughness.Tex2D"
+file = "FlightHelmet.StaticMesh/FlightHelmet.image.7.MetallicRoughness.Tex2D"
+size = 5592432
+mtime = 134384543952477751
+
+[[assets]]
+id = "01a1c351ff377f1fa8bc8282730dfd9b"
+type = "tex"
+path = "FlightHelmet.StaticMesh/FlightHelmet.image.8.BaseColor.Tex2D"
+file = "FlightHelmet.StaticMesh/FlightHelmet.image.8.BaseColor.Tex2D"
+size = 5592432
+mtime = 134384544087448355
+
+[[assets]]
+id = "01a1c351ff377f1fa8bc8282730dfd9c"
+type = "tex"
+path = "FlightHelmet.StaticMesh/FlightHelmet.image.9.Normal.Tex2D"
+file = "FlightHelmet.StaticMesh/FlightHelmet.image.9.Normal.Tex2D"
+size = 5592432
+mtime = 134384544090291304
+
+[[assets]]
+id = "01a1c351ff427e45aa6de72426715693"
+type = "tex"
+path = "image/Brickwall/Albedo.Tex2D"
+file = "image/Brickwall/Albedo.Tex2D"
+size = 699088
+mtime = 134166250864582114
+
+[[assets]]
+id = "01a1c351ff4370adb9f978c052204ebd"
+type = "tex"
+path = "image/Brickwall/Displacement.Tex2D"
+file = "image/Brickwall/Displacement.Tex2D"
+size = 349560
+mtime = 134166250890533260
+
+[[assets]]
+id = "01a1c351ff4370adb9f978c052204ebe"
+type = "tex"
+path = "image/Brickwall/Normal.Tex2D"
+file = "image/Brickwall/Normal.Tex2D"
+size = 699088
+mtime = 134337644950114464
+
+[[assets]]
+id = "01a1c351ff4370adb9f978c052204ebf"
+type = "tex"
+path = "image/Brickwall/Roughness.Tex2D"
+file = "image/Brickwall/Roughness.Tex2D"
+size = 349560
+mtime = 134166251024072666
+
+[[assets]]
+id = "01a1c351ff45707ba8e6b2fee2d3d93a"
+type = "tex"
+path = "image/Environments/field.Tex2D"
+file = "image/Environments/field.Tex2D"
+size = 174800
+mtime = 134195445152793751
+
+[[assets]]
+id = "01a1c351ff45707ba8e6b2fee2d3d93b"
+type = "tex"
+path = "image/Environments/sky_34_2k/sky_34_cubemap_2k/sky_34_cubemap_2k.Tex2D"
+file = "image/Environments/sky_34_2k/sky_34_cubemap_2k/sky_34_cubemap_2k.Tex2D"
+size = 1398128
+mtime = 134380001981124776
+
+[[assets]]
+id = "01a1c351ff45707ba8e6b2fee2d3d93c"
+type = "tex"
+path = "image/Environments/sky_34_2k/sky_34_cubemap_2k/sky_34_cubemap_2k.TexCube"
+file = "image/Environments/sky_34_2k/sky_34_cubemap_2k/sky_34_cubemap_2k.TexCube"
+size = 2097152
+mtime = 134379855844943013
+
+[[assets]]
+id = "01a1c351ff45707ba8e6b2fee2d3d93d"
+type = "tex"
+path = "image/Environments/sky_34_2k/sky_34_cubemap_2k/sky_34_cubemap_2k.TexOct"
+file = "image/Environments/sky_34_2k/sky_34_cubemap_2k/sky_34_cubemap_2k.TexOct"
+size = 1398128
+mtime = 134379852711436819
+
+[[assets]]
+id = "01a1c351ff467e2dbb4cfa53123c9539"
+type = "tex"
+path = "image/Environments/sky_34_2k/sky_34_cubemap_2k/sky_34_cubemap_2k_irradiance.TexCube"
+file = "image/Environments/sky_34_2k/sky_34_cubemap_2k/sky_34_cubemap_2k_irradiance.TexCube"
+size = 6176
+mtime = 134379855845878357
+
+[[assets]]
+id = "01a1c351ff467e2dbb4cfa53123c953a"
+type = "tex"
+path = "image/Environments/sky_34_2k/sky_34_cubemap_2k/sky_34_cubemap_2k_irradiance.TexOct"
+file = "image/Environments/sky_34_2k/sky_34_cubemap_2k/sky_34_cubemap_2k_irradiance.TexOct"
+size = 4128
+mtime = 134379852712363506
+
+[[assets]]
+id = "01a1c351ff467e2dbb4cfa53123c953b"
+type = "tex"
+path = "image/Environments/sky_34_2k/sky_34_cubemap_2k/sky_34_cubemap_2k_prefilter.TexCube"
+file = "image/Environments/sky_34_2k/sky_34_cubemap_2k/sky_34_cubemap_2k_prefilter.TexCube"
+size = 2097152
+mtime = 134379855940588205
+
+[[assets]]
+id = "01a1c351ff467e2dbb4cfa53123c953c"
+type = "tex"
+path = "image/Environments/sky_34_2k/sky_34_cubemap_2k/sky_34_cubemap_2k_prefilter.TexOct"
+file = "image/Environments/sky_34_2k/sky_34_cubemap_2k/sky_34_cubemap_2k_prefilter.TexOct"
+size = 1398112
+mtime = 134379852793264336
+
+[[assets]]
+id = "01a1c351ff477f96b42581d908f5b2ee"
+type = "tex"
+path = "image/Gear.Tex2D"
+file = "image/Gear.Tex2D"
+size = 21872
+mtime = 134166251306896297
+
+[[assets]]
+id = "01a1c351ff5f7b46afaf9133ace42e4c"
+type = "tex"
+path = "image/PeachHouse.Tex2D"
+file = "image/PeachHouse.Tex2D"
+size = 1398128
+mtime = 134166251352726945
+
+[[assets]]
+id = "01a1c351ff6078aa97b87512e0dec757"
+type = "tex"
+path = "image/PeachWine.Tex2D"
+file = "image/PeachWine.Tex2D"
+size = 1398128
+mtime = 134166251385347059
+
+[[assets]]
+id = "01a1c351ff637e748312fe99b8a6ef27"
+type = "tex"
+path = "image/TexCoord.Tex2D"
+file = "image/TexCoord.Tex2D"
+size = 65568
+mtime = 134337767051021314
+
+[[assets]]
+id = "01a1c351ff637e748312fe99b8a6ef28"
+type = "tex"
+path = "image/Yong.Tex2D"
+file = "image/Yong.Tex2D"
+size = 21872
+mtime = 134166251388189156
+
+[[assets]]
+id = "01a1c351ff427e45aa6de72426715692"
+type = "tex"
+path = "image/brdflut.Tex2D"
+file = "image/brdflut.Tex2D"
+size = 349552
+mtime = 134166251303475695
+
+[[assets]]
+id = "01a1c351ff4370adb9f978c052204ec0"
+type = "tex"
+path = "image/circle/AmbientOcclusionMap.Tex2D"
+file = "image/circle/AmbientOcclusionMap.Tex2D"
+size = 174792
+mtime = 134097871908891603
+
+[[assets]]
+id = "01a1c351ff4479d08527e8ec02447900"
+type = "tex"
+path = "image/circle/DisplacementMap.Tex2D"
+file = "image/circle/DisplacementMap.Tex2D"
+size = 174792
+mtime = 134097871908972136
+
+[[assets]]
+id = "01a1c351ff4479d08527e8ec02447901"
+type = "tex"
+path = "image/circle/NormalMap.Tex2D"
+file = "image/circle/NormalMap.Tex2D"
+size = 349552
+mtime = 134337645514711744
+
+[[assets]]
+id = "01a1c351ff45707ba8e6b2fee2d3d939"
+type = "tex"
+path = "image/circle/SpecularMap.Tex2D"
+file = "image/circle/SpecularMap.Tex2D"
+size = 174792
+mtime = 134097871918628238
+
+[[assets]]
+id = "01a1c351ff4479d08527e8ec024478ff"
+type = "tex"
+path = "image/circle/canvas.Tex2D"
+file = "image/circle/canvas.Tex2D"
+size = 60552
+mtime = 134097871908925696
+
+[[assets]]
+id = "01a1c351ff477f96b42581d908f5b2ed"
+type = "tex"
+path = "image/flat_normal.Tex2D"
+file = "image/flat_normal.Tex2D"
+size = 80
+mtime = 134337645515006610
+
+[[assets]]
+id = "01a1c351ff477f96b42581d908f5b2ef"
+type = "tex"
+path = "image/gradient/0.Tex2D"
+file = "image/gradient/0.Tex2D"
+size = 43720
+mtime = 134190101531282801
+
+[[assets]]
+id = "01a1c351ff477f96b42581d908f5b2f0"
+type = "tex"
+path = "image/gradient/1.Tex2D"
+file = "image/gradient/1.Tex2D"
+size = 43720
+mtime = 134190101531381237
+
+[[assets]]
+id = "01a1c351ff477f96b42581d908f5b2f1"
+type = "tex"
+path = "image/gradient/10.Tex2D"
+file = "image/gradient/10.Tex2D"
+size = 43720
+mtime = 134190101531381237
+
+[[assets]]
+id = "01a1c351ff487bfe8222d918d4e580e2"
+type = "tex"
+path = "image/gradient/11.Tex2D"
+file = "image/gradient/11.Tex2D"
+size = 43720
+mtime = 134190101531381237
+
+[[assets]]
+id = "01a1c351ff487bfe8222d918d4e580e3"
+type = "tex"
+path = "image/gradient/12.Tex2D"
+file = "image/gradient/12.Tex2D"
+size = 43720
+mtime = 134190101531537508
+
+[[assets]]
+id = "01a1c351ff487bfe8222d918d4e580e4"
+type = "tex"
+path = "image/gradient/13.Tex2D"
+file = "image/gradient/13.Tex2D"
+size = 43720
+mtime = 134190101531694701
+
+[[assets]]
+id = "01a1c351ff487bfe8222d918d4e580e5"
+type = "tex"
+path = "image/gradient/14.Tex2D"
+file = "image/gradient/14.Tex2D"
+size = 43720
+mtime = 134190101531694701
+
+[[assets]]
+id = "01a1c351ff487bfe8222d918d4e580e6"
+type = "tex"
+path = "image/gradient/15.Tex2D"
+file = "image/gradient/15.Tex2D"
+size = 43720
+mtime = 134190101531851962
+
+[[assets]]
+id = "01a1c351ff497a7c89549321a5433dea"
+type = "tex"
+path = "image/gradient/16.Tex2D"
+file = "image/gradient/16.Tex2D"
+size = 43720
+mtime = 134190101531851962
+
+[[assets]]
+id = "01a1c351ff497a7c89549321a5433deb"
+type = "tex"
+path = "image/gradient/17.Tex2D"
+file = "image/gradient/17.Tex2D"
+size = 43720
+mtime = 134190101531954108
+
+[[assets]]
+id = "01a1c351ff497a7c89549321a5433dec"
+type = "tex"
+path = "image/gradient/18.Tex2D"
+file = "image/gradient/18.Tex2D"
+size = 43720
+mtime = 134190101531954108
+
+[[assets]]
+id = "01a1c351ff497a7c89549321a5433ded"
+type = "tex"
+path = "image/gradient/19.Tex2D"
+file = "image/gradient/19.Tex2D"
+size = 43720
+mtime = 134190101532008497
+
+[[assets]]
+id = "01a1c351ff4a7ab1a360ebfc207ea5d9"
+type = "tex"
+path = "image/gradient/2.Tex2D"
+file = "image/gradient/2.Tex2D"
+size = 43720
+mtime = 134190101532008497
+
+[[assets]]
+id = "01a1c351ff4a7ab1a360ebfc207ea5da"
+type = "tex"
+path = "image/gradient/20.Tex2D"
+file = "image/gradient/20.Tex2D"
+size = 43720
+mtime = 134190101532008497
+
+[[assets]]
+id = "01a1c351ff4a7ab1a360ebfc207ea5db"
+type = "tex"
+path = "image/gradient/21.Tex2D"
+file = "image/gradient/21.Tex2D"
+size = 43720
+mtime = 134190101532165299
+
+[[assets]]
+id = "01a1c351ff4a7ab1a360ebfc207ea5dc"
+type = "tex"
+path = "image/gradient/22.Tex2D"
+file = "image/gradient/22.Tex2D"
+size = 43720
+mtime = 134190101532165299
+
+[[assets]]
+id = "01a1c351ff4a7ab1a360ebfc207ea5dd"
+type = "tex"
+path = "image/gradient/3.Tex2D"
+file = "image/gradient/3.Tex2D"
+size = 43720
+mtime = 134190101532165299
+
+[[assets]]
+id = "01a1c351ff4a7ab1a360ebfc207ea5de"
+type = "tex"
+path = "image/gradient/4.Tex2D"
+file = "image/gradient/4.Tex2D"
+size = 43720
+mtime = 134190101532324060
+
+[[assets]]
+id = "01a1c351ff4b7639ac0cc102206aceb7"
+type = "tex"
+path = "image/gradient/5.Tex2D"
+file = "image/gradient/5.Tex2D"
+size = 43720
+mtime = 134190101532324060
+
+[[assets]]
+id = "01a1c351ff4b7639ac0cc102206aceb8"
+type = "tex"
+path = "image/gradient/6.Tex2D"
+file = "image/gradient/6.Tex2D"
+size = 43720
+mtime = 134190101532324060
+
+[[assets]]
+id = "01a1c351ff4b7639ac0cc102206aceb9"
+type = "tex"
+path = "image/gradient/7.Tex2D"
+file = "image/gradient/7.Tex2D"
+size = 43720
+mtime = 134190101532324060
+
+[[assets]]
+id = "01a1c351ff4b7639ac0cc102206aceba"
+type = "tex"
+path = "image/gradient/8.Tex2D"
+file = "image/gradient/8.Tex2D"
+size = 43720
+mtime = 134190101532480871
+
+[[assets]]
+id = "01a1c351ff4c792f9e08bdc2ae0b059d"
+type = "tex"
+path = "image/gradient/9.Tex2D"
+file = "image/gradient/9.Tex2D"
+size = 43720
+mtime = 134190101532480871
+
+[[assets]]
+id = "01a1c351ff4c792f9e08bdc2ae0b059e"
+type = "tex"
+path = "image/heightmap.Tex2D"
+file = "image/heightmap.Tex2D"
+size = 5488
+mtime = 134166251309559724
+
+[[assets]]
+id = "01a1c351ff4c792f9e08bdc2ae0b059f"
+type = "tex"
+path = "image/icon/freepik/001-online resume.Tex2D"
+file = "image/icon/freepik/001-online resume.Tex2D"
+size = 349552
+mtime = 134097871931620766
+
+[[assets]]
+id = "01a1c351ff4c792f9e08bdc2ae0b05a0"
+type = "tex"
+path = "image/icon/freepik/002-salary.Tex2D"
+file = "image/icon/freepik/002-salary.Tex2D"
+size = 349552
+mtime = 134097871939598279
+
+[[assets]]
+id = "01a1c351ff4c792f9e08bdc2ae0b05a1"
+type = "tex"
+path = "image/icon/freepik/003-application.Tex2D"
+file = "image/icon/freepik/003-application.Tex2D"
+size = 349552
+mtime = 134097871947567278
+
+[[assets]]
+id = "01a1c351ff4d7c2287118ddfd28f60b3"
+type = "tex"
+path = "image/icon/freepik/004-job interview.Tex2D"
+file = "image/icon/freepik/004-job interview.Tex2D"
+size = 349552
+mtime = 134097871955541042
+
+[[assets]]
+id = "01a1c351ff4d7c2287118ddfd28f60b4"
+type = "tex"
+path = "image/icon/freepik/005-investment.Tex2D"
+file = "image/icon/freepik/005-investment.Tex2D"
+size = 349552
+mtime = 134097871963527037
+
+[[assets]]
+id = "01a1c351ff4d7c2287118ddfd28f60b5"
+type = "tex"
+path = "image/icon/freepik/006-job seeker.Tex2D"
+file = "image/icon/freepik/006-job seeker.Tex2D"
+size = 349552
+mtime = 134097871971461898
+
+[[assets]]
+id = "01a1c351ff4d7c2287118ddfd28f60b6"
+type = "tex"
+path = "image/icon/freepik/007-file.Tex2D"
+file = "image/icon/freepik/007-file.Tex2D"
+size = 349552
+mtime = 134097871979408831
+
+[[assets]]
+id = "01a1c351ff4e747499aae5116dd97ab5"
+type = "tex"
+path = "image/icon/freepik/008-Cooperation.Tex2D"
+file = "image/icon/freepik/008-Cooperation.Tex2D"
+size = 349552
+mtime = 134097871987411274
+
+[[assets]]
+id = "01a1c351ff4e747499aae5116dd97ab6"
+type = "tex"
+path = "image/icon/freepik/009-CV.Tex2D"
+file = "image/icon/freepik/009-CV.Tex2D"
+size = 349552
+mtime = 134097871996669152
+
+[[assets]]
+id = "01a1c351ff4e747499aae5116dd97ab7"
+type = "tex"
+path = "image/icon/freepik/010-personal data.Tex2D"
+file = "image/icon/freepik/010-personal data.Tex2D"
+size = 349552
+mtime = 134097872013432935
+
+[[assets]]
+id = "01a1c351ff4e747499aae5116dd97ab8"
+type = "tex"
+path = "image/icon/freepik/011-job interview.Tex2D"
+file = "image/icon/freepik/011-job interview.Tex2D"
+size = 349552
+mtime = 134097872023115833
+
+[[assets]]
+id = "01a1c351ff4e747499aae5116dd97ab9"
+type = "tex"
+path = "image/icon/freepik/012-calendar.Tex2D"
+file = "image/icon/freepik/012-calendar.Tex2D"
+size = 349552
+mtime = 134097872031667890
+
+[[assets]]
+id = "01a1c351ff4f71c4849e94adc78942d4"
+type = "tex"
+path = "image/icon/freepik/013-home.Tex2D"
+file = "image/icon/freepik/013-home.Tex2D"
+size = 349552
+mtime = 134097872040462915
+
+[[assets]]
+id = "01a1c351ff4f71c4849e94adc78942d5"
+type = "tex"
+path = "image/icon/freepik/014-location.Tex2D"
+file = "image/icon/freepik/014-location.Tex2D"
+size = 349552
+mtime = 134097872048838597
+
+[[assets]]
+id = "01a1c351ff4f71c4849e94adc78942d6"
+type = "tex"
+path = "image/icon/freepik/015-photo.Tex2D"
+file = "image/icon/freepik/015-photo.Tex2D"
+size = 349552
+mtime = 134097872057103561
+
+[[assets]]
+id = "01a1c351ff4f71c4849e94adc78942d7"
+type = "tex"
+path = "image/icon/freepik/016-file.Tex2D"
+file = "image/icon/freepik/016-file.Tex2D"
+size = 349552
+mtime = 134097872065423168
+
+[[assets]]
+id = "01a1c351ff4f71c4849e94adc78942d8"
+type = "tex"
+path = "image/icon/freepik/017-book.Tex2D"
+file = "image/icon/freepik/017-book.Tex2D"
+size = 349552
+mtime = 134097872073585001
+
+[[assets]]
+id = "01a1c351ff50715083a6ab33005f34f9"
+type = "tex"
+path = "image/icon/freepik/018-profile.Tex2D"
+file = "image/icon/freepik/018-profile.Tex2D"
+size = 349552
+mtime = 134097872082276590
+
+[[assets]]
+id = "01a1c351ff50715083a6ab33005f34fa"
+type = "tex"
+path = "image/icon/freepik/019-employee.Tex2D"
+file = "image/icon/freepik/019-employee.Tex2D"
+size = 349552
+mtime = 134097872092490879
+
+[[assets]]
+id = "01a1c351ff50715083a6ab33005f34fb"
+type = "tex"
+path = "image/icon/freepik/020-file.Tex2D"
+file = "image/icon/freepik/020-file.Tex2D"
+size = 349552
+mtime = 134097872105758428
+
+[[assets]]
+id = "01a1c351ff50715083a6ab33005f34fc"
+type = "tex"
+path = "image/icon/freepik/021-best employee.Tex2D"
+file = "image/icon/freepik/021-best employee.Tex2D"
+size = 349552
+mtime = 134097872119389788
+
+[[assets]]
+id = "01a1c351ff517b71a077f7bea32e94d1"
+type = "tex"
+path = "image/icon/freepik/022-achievement.Tex2D"
+file = "image/icon/freepik/022-achievement.Tex2D"
+size = 349552
+mtime = 134097872129766180
+
+[[assets]]
+id = "01a1c351ff517b71a077f7bea32e94d2"
+type = "tex"
+path = "image/icon/freepik/023-badge.Tex2D"
+file = "image/icon/freepik/023-badge.Tex2D"
+size = 349552
+mtime = 134097872139336190
+
+[[assets]]
+id = "01a1c351ff517b71a077f7bea32e94d3"
+type = "tex"
+path = "image/icon/freepik/024-job opportunities.Tex2D"
+file = "image/icon/freepik/024-job opportunities.Tex2D"
+size = 349552
+mtime = 134097872150017498
+
+[[assets]]
+id = "01a1c351ff517b71a077f7bea32e94d4"
+type = "tex"
+path = "image/icon/freepik/025-skill.Tex2D"
+file = "image/icon/freepik/025-skill.Tex2D"
+size = 349552
+mtime = 134097872159075668
+
+[[assets]]
+id = "01a1c351ff517b71a077f7bea32e94d5"
+type = "tex"
+path = "image/icon/freepik/026-working.Tex2D"
+file = "image/icon/freepik/026-working.Tex2D"
+size = 349552
+mtime = 134097872168471697
+
+[[assets]]
+id = "01a1c351ff527b2ead0f267a3f704069"
+type = "tex"
+path = "image/icon/freepik/027-trophy.Tex2D"
+file = "image/icon/freepik/027-trophy.Tex2D"
+size = 349552
+mtime = 134097872177045704
+
+[[assets]]
+id = "01a1c351ff527b2ead0f267a3f70406a"
+type = "tex"
+path = "image/icon/freepik/028-CV.Tex2D"
+file = "image/icon/freepik/028-CV.Tex2D"
+size = 349552
+mtime = 134097872185021162
+
+[[assets]]
+id = "01a1c351ff527b2ead0f267a3f70406b"
+type = "tex"
+path = "image/icon/freepik/029-headhunter.Tex2D"
+file = "image/icon/freepik/029-headhunter.Tex2D"
+size = 349552
+mtime = 134097872193513490
+
+[[assets]]
+id = "01a1c351ff5374ef95243801d3d5b777"
+type = "tex"
+path = "image/icon/freepik/030-CV.Tex2D"
+file = "image/icon/freepik/030-CV.Tex2D"
+size = 349552
+mtime = 134097872201723810
+
+[[assets]]
+id = "01a1c351ff5374ef95243801d3d5b778"
+type = "tex"
+path = "image/icon/freepik/031-best employee.Tex2D"
+file = "image/icon/freepik/031-best employee.Tex2D"
+size = 349552
+mtime = 134097872209793412
+
+[[assets]]
+id = "01a1c351ff5374ef95243801d3d5b779"
+type = "tex"
+path = "image/icon/freepik/032-chart.Tex2D"
+file = "image/icon/freepik/032-chart.Tex2D"
+size = 349552
+mtime = 134097872218948484
+
+[[assets]]
+id = "01a1c351ff5374ef95243801d3d5b77a"
+type = "tex"
+path = "image/icon/freepik/033-headhunter.Tex2D"
+file = "image/icon/freepik/033-headhunter.Tex2D"
+size = 349552
+mtime = 134097872227348395
+
+[[assets]]
+id = "01a1c351ff547e069e2894a02abd85c1"
+type = "tex"
+path = "image/icon/freepik/034-certificate.Tex2D"
+file = "image/icon/freepik/034-certificate.Tex2D"
+size = 349552
+mtime = 134097872235873126
+
+[[assets]]
+id = "01a1c351ff547e069e2894a02abd85c2"
+type = "tex"
+path = "image/icon/freepik/035-job offer.Tex2D"
+file = "image/icon/freepik/035-job offer.Tex2D"
+size = 349552
+mtime = 134097872244262312
+
+[[assets]]
+id = "01a1c351ff547e069e2894a02abd85c3"
+type = "tex"
+path = "image/icon/freepik/036-check.Tex2D"
+file = "image/icon/freepik/036-check.Tex2D"
+size = 349552
+mtime = 134097872252786484
+
+[[assets]]
+id = "01a1c351ff547e069e2894a02abd85c4"
+type = "tex"
+path = "image/icon/freepik/037-graduated.Tex2D"
+file = "image/icon/freepik/037-graduated.Tex2D"
+size = 349552
+mtime = 134097872260934407
+
+[[assets]]
+id = "01a1c351ff55736a891cd48213224161"
+type = "tex"
+path = "image/icon/freepik/038-profile.Tex2D"
+file = "image/icon/freepik/038-profile.Tex2D"
+size = 349552
+mtime = 134097872268996567
+
+[[assets]]
+id = "01a1c351ff55736a891cd48213224162"
+type = "tex"
+path = "image/icon/freepik/039-photo.Tex2D"
+file = "image/icon/freepik/039-photo.Tex2D"
+size = 349552
+mtime = 134097872277165395
+
+[[assets]]
+id = "01a1c351ff55736a891cd48213224163"
+type = "tex"
+path = "image/icon/freepik/040-envelope.Tex2D"
+file = "image/icon/freepik/040-envelope.Tex2D"
+size = 349552
+mtime = 134097872285264017
+
+[[assets]]
+id = "01a1c351ff55736a891cd48213224164"
+type = "tex"
+path = "image/icon/freepik/041-curriculum vitae.Tex2D"
+file = "image/icon/freepik/041-curriculum vitae.Tex2D"
+size = 349552
+mtime = 134097872293374247
+
+[[assets]]
+id = "01a1c351ff5671ce8a2e84d56e48a61f"
+type = "tex"
+path = "image/icon/freepik/042-headhunting.Tex2D"
+file = "image/icon/freepik/042-headhunting.Tex2D"
+size = 349552
+mtime = 134097872301474254
+
+[[assets]]
+id = "01a1c351ff5671ce8a2e84d56e48a620"
+type = "tex"
+path = "image/icon/freepik/043-portfolio.Tex2D"
+file = "image/icon/freepik/043-portfolio.Tex2D"
+size = 349552
+mtime = 134097872309544341
+
+[[assets]]
+id = "01a1c351ff5671ce8a2e84d56e48a621"
+type = "tex"
+path = "image/icon/freepik/044-chart.Tex2D"
+file = "image/icon/freepik/044-chart.Tex2D"
+size = 349552
+mtime = 134097872317674514
+
+[[assets]]
+id = "01a1c351ff5671ce8a2e84d56e48a622"
+type = "tex"
+path = "image/icon/freepik/045-email.Tex2D"
+file = "image/icon/freepik/045-email.Tex2D"
+size = 349552
+mtime = 134097872325730177
+
+[[assets]]
+id = "01a1c351ff577a6b9b64397140ceef9d"
+type = "tex"
+path = "image/icon/freepik/046-portfolio.Tex2D"
+file = "image/icon/freepik/046-portfolio.Tex2D"
+size = 349552
+mtime = 134097872333757995
+
+[[assets]]
+id = "01a1c351ff577a6b9b64397140ceef9e"
+type = "tex"
+path = "image/icon/freepik/047-contract.Tex2D"
+file = "image/icon/freepik/047-contract.Tex2D"
+size = 349552
+mtime = 134097872341853929
+
+[[assets]]
+id = "01a1c351ff577a6b9b64397140ceef9f"
+type = "tex"
+path = "image/icon/freepik/048-office chair.Tex2D"
+file = "image/icon/freepik/048-office chair.Tex2D"
+size = 349552
+mtime = 134097872349946064
+
+[[assets]]
+id = "01a1c351ff577a6b9b64397140ceefa0"
+type = "tex"
+path = "image/icon/freepik/049-office building.Tex2D"
+file = "image/icon/freepik/049-office building.Tex2D"
+size = 349552
+mtime = 134097872358185503
+
+[[assets]]
+id = "01a1c351ff577a6b9b64397140ceefa1"
+type = "tex"
+path = "image/icon/freepik/050-profile.Tex2D"
+file = "image/icon/freepik/050-profile.Tex2D"
+size = 349552
+mtime = 134097872366459234
+
+[[assets]]
+id = "01a1c351ff5873bb8fdfc16b9e1026a8"
+type = "tex"
+path = "image/lena.Tex2D"
+file = "image/lena.Tex2D"
+size = 349552
+mtime = 134166251318688256
+
+[[assets]]
+id = "01a1c351ff5873bb8fdfc16b9e1026a9"
+type = "tex"
+path = "image/mipmaps/MipLevels.BC7.Tex2D"
+file = "image/mipmaps/MipLevels.BC7.Tex2D"
+size = 87408
+mtime = 134337555382153902
+
+[[assets]]
+id = "01a1c351ff5873bb8fdfc16b9e1026aa"
+type = "tex"
+path = "image/mipmaps/MipLevels.RGBA8.Tex2D"
+file = "image/mipmaps/MipLevels.RGBA8.Tex2D"
+size = 349560
+mtime = 134337555133134447
+
+[[assets]]
+id = "01a1c351ff5873bb8fdfc16b9e1026ab"
+type = "tex"
+path = "image/noise32.Tex2D"
+file = "image/noise32.Tex2D"
+size = 1392
+mtime = 134166251318972980
+
+[[assets]]
+id = "01a1c351ff5873bb8fdfc16b9e1026ac"
+type = "tex"
+path = "image/pbr/AlphaChecker/baseColor.Tex2D"
+file = "image/pbr/AlphaChecker/baseColor.Tex2D"
+size = 262176
+mtime = 134348603159771795
+
+[[assets]]
+id = "01a1c351ff597de6b2336c6e52c7bc63"
+type = "tex"
+path = "image/pbr/AlphaChecker/white.Tex2D"
+file = "image/pbr/AlphaChecker/white.Tex2D"
+size = 262176
+mtime = 134348666211559454
+
+[[assets]]
+id = "01a1c351ff597de6b2336c6e52c7bc64"
+type = "tex"
+path = "image/pbr/Concrete_Plain/baseColor.Tex2D"
+file = "image/pbr/Concrete_Plain/baseColor.Tex2D"
+size = 1398128
+mtime = 134176233059225254
+
+[[assets]]
+id = "01a1c351ff597de6b2336c6e52c7bc65"
+type = "tex"
+path = "image/pbr/Concrete_Plain/normal.Tex2D"
+file = "image/pbr/Concrete_Plain/normal.Tex2D"
+size = 1398128
+mtime = 134337644954645908
+
+[[assets]]
+id = "01a1c351ff597de6b2336c6e52c7bc66"
+type = "tex"
+path = "image/pbr/Concrete_Plain/roughness.Tex2D"
+file = "image/pbr/Concrete_Plain/roughness.Tex2D"
+size = 1398128
+mtime = 134176233123737240
+
+[[assets]]
+id = "01a1c351ff5a775b92e7e800ad98ab21"
+type = "tex"
+path = "image/pbr/Concrete_Planks/baseColor.Tex2D"
+file = "image/pbr/Concrete_Planks/baseColor.Tex2D"
+size = 1398128
+mtime = 134176233156086862
+
+[[assets]]
+id = "01a1c351ff5a775b92e7e800ad98ab22"
+type = "tex"
+path = "image/pbr/Concrete_Planks/normal.Tex2D"
+file = "image/pbr/Concrete_Planks/normal.Tex2D"
+size = 1398128
+mtime = 134337644959212398
+
+[[assets]]
+id = "01a1c351ff5a775b92e7e800ad98ab23"
+type = "tex"
+path = "image/pbr/Concrete_Planks/roughness.Tex2D"
+file = "image/pbr/Concrete_Planks/roughness.Tex2D"
+size = 1398128
+mtime = 134176233224136347
+
+[[assets]]
+id = "01a1c351ff5a775b92e7e800ad98ab24"
+type = "tex"
+path = "image/pbr/Concrete_Tiles/baseColor.Tex2D"
+file = "image/pbr/Concrete_Tiles/baseColor.Tex2D"
+size = 1398128
+mtime = 134176233256388827
+
+[[assets]]
+id = "01a1c351ff5a775b92e7e800ad98ab25"
+type = "tex"
+path = "image/pbr/Concrete_Tiles/normal.Tex2D"
+file = "image/pbr/Concrete_Tiles/normal.Tex2D"
+size = 1398128
+mtime = 134337644964037245
+
+[[assets]]
+id = "01a1c351ff5b732882e42e736b6a7f2d"
+type = "tex"
+path = "image/pbr/Concrete_Tiles/roughness.Tex2D"
+file = "image/pbr/Concrete_Tiles/roughness.Tex2D"
+size = 1398128
+mtime = 134176233321893558
+
+[[assets]]
+id = "01a1c351ff5b732882e42e736b6a7f2f"
+type = "tex"
+path = "image/pbr/Fresco_Decor_Wallpaper/Mask.Tex2D"
+file = "image/pbr/Fresco_Decor_Wallpaper/Mask.Tex2D"
+size = 1398128
+mtime = 134176233387069336
+
+[[assets]]
+id = "01a1c351ff5b732882e42e736b6a7f30"
+type = "tex"
+path = "image/pbr/Fresco_Decor_Wallpaper/Normal.Tex2D"
+file = "image/pbr/Fresco_Decor_Wallpaper/Normal.Tex2D"
+size = 1398128
+mtime = 134337644968847205
+
+[[assets]]
+id = "01a1c351ff5b732882e42e736b6a7f2e"
+type = "tex"
+path = "image/pbr/Fresco_Decor_Wallpaper/baseColor.Tex2D"
+file = "image/pbr/Fresco_Decor_Wallpaper/baseColor.Tex2D"
+size = 1398128
+mtime = 134176233354470561
+
+[[assets]]
+id = "01a1c351ff5b732882e42e736b6a7f31"
+type = "tex"
+path = "image/pbr/TH_Brown_Leather/baseColor.Tex2D"
+file = "image/pbr/TH_Brown_Leather/baseColor.Tex2D"
+size = 1398128
+mtime = 134176233451483921
+
+[[assets]]
+id = "01a1c351ff5c772082a79748b0875b84"
+type = "tex"
+path = "image/pbr/TH_Brown_Leather/disp_8k.Tex2D"
+file = "image/pbr/TH_Brown_Leather/disp_8k.Tex2D"
+size = 699080
+mtime = 134176233451703873
+
+[[assets]]
+id = "01a1c351ff5c772082a79748b0875b85"
+type = "tex"
+path = "image/pbr/TH_Brown_Leather/normal.Tex2D"
+file = "image/pbr/TH_Brown_Leather/normal.Tex2D"
+size = 1398128
+mtime = 134337644973754639
+
+[[assets]]
+id = "01a1c351ff5c772082a79748b0875b86"
+type = "tex"
+path = "image/pbr/TH_Brown_Leather/roughness.Tex2D"
+file = "image/pbr/TH_Brown_Leather/roughness.Tex2D"
+size = 699080
+mtime = 134176233484352636
+
+[[assets]]
+id = "01a1c351ff5c772082a79748b0875b87"
+type = "tex"
+path = "image/pbr/TH_Cobblestone_Color/baseColor.Tex2D"
+file = "image/pbr/TH_Cobblestone_Color/baseColor.Tex2D"
+size = 1398128
+mtime = 134176233516629470
+
+[[assets]]
+id = "01a1c351ff5c772082a79748b0875b88"
+type = "tex"
+path = "image/pbr/TH_Cobblestone_Color/normal.Tex2D"
+file = "image/pbr/TH_Cobblestone_Color/normal.Tex2D"
+size = 1398128
+mtime = 134337644978310213
+
+[[assets]]
+id = "01a1c351ff5d7e8b94f3b98474ec059a"
+type = "tex"
+path = "image/pbr/TH_Cobblestone_Color/roughness.Tex2D"
+file = "image/pbr/TH_Cobblestone_Color/roughness.Tex2D"
+size = 1398128
+mtime = 134176233581530181
+
+[[assets]]
+id = "01a1c351ff5d7e8b94f3b98474ec059b"
+type = "tex"
+path = "image/pbr/TH_Large_Square_Pattern/baseColor.Tex2D"
+file = "image/pbr/TH_Large_Square_Pattern/baseColor.Tex2D"
+size = 1398128
+mtime = 134176233613826703
+
+[[assets]]
+id = "01a1c351ff5d7e8b94f3b98474ec059c"
+type = "tex"
+path = "image/pbr/TH_Large_Square_Pattern/normal.Tex2D"
+file = "image/pbr/TH_Large_Square_Pattern/normal.Tex2D"
+size = 1398128
+mtime = 134337644983440673
+
+[[assets]]
+id = "01a1c351ff5d7e8b94f3b98474ec059d"
+type = "tex"
+path = "image/pbr/TH_Large_Square_Pattern/roughness.Tex2D"
+file = "image/pbr/TH_Large_Square_Pattern/roughness.Tex2D"
+size = 1398128
+mtime = 134176233678770701
+
+[[assets]]
+id = "01a1c351ff5e7165b77eb027df62500f"
+type = "tex"
+path = "image/pbr/TH_Sandstone_Blocks/baseColor.Tex2D"
+file = "image/pbr/TH_Sandstone_Blocks/baseColor.Tex2D"
+size = 1398128
+mtime = 134176233711125575
+
+[[assets]]
+id = "01a1c351ff5e7165b77eb027df625010"
+type = "tex"
+path = "image/pbr/TH_Sandstone_Blocks/normal.Tex2D"
+file = "image/pbr/TH_Sandstone_Blocks/normal.Tex2D"
+size = 1398128
+mtime = 134337644987765654
+
+[[assets]]
+id = "01a1c351ff5e7165b77eb027df625011"
+type = "tex"
+path = "image/pbr/TH_Sandstone_Blocks/roughness.Tex2D"
+file = "image/pbr/TH_Sandstone_Blocks/roughness.Tex2D"
+size = 1398128
+mtime = 134176233820727171
+
+[[assets]]
+id = "01a1c351ff5e7165b77eb027df625012"
+type = "tex"
+path = "image/pbr/TH_Sidewalk_Brick_Floor/baseColor.Tex2D"
+file = "image/pbr/TH_Sidewalk_Brick_Floor/baseColor.Tex2D"
+size = 1398128
+mtime = 134176233872543221
+
+[[assets]]
+id = "01a1c351ff5e7165b77eb027df625013"
+type = "tex"
+path = "image/pbr/TH_Sidewalk_Brick_Floor/normal.Tex2D"
+file = "image/pbr/TH_Sidewalk_Brick_Floor/normal.Tex2D"
+size = 1398128
+mtime = 134337644993103718
+
+[[assets]]
+id = "01a1c351ff5f7b46afaf9133ace42e48"
+type = "tex"
+path = "image/pbr/TH_Sidewalk_Brick_Floor/roughness.Tex2D"
+file = "image/pbr/TH_Sidewalk_Brick_Floor/roughness.Tex2D"
+size = 1398128
+mtime = 134176233955528391
+
+[[assets]]
+id = "01a1c351ff5f7b46afaf9133ace42e49"
+type = "tex"
+path = "image/pbr/TH_Square_Floor_Pattern/baseColor.Tex2D"
+file = "image/pbr/TH_Square_Floor_Pattern/baseColor.Tex2D"
+size = 1398128
+mtime = 134176233990529945
+
+[[assets]]
+id = "01a1c351ff5f7b46afaf9133ace42e4a"
+type = "tex"
+path = "image/pbr/TH_Square_Floor_Pattern/normal.Tex2D"
+file = "image/pbr/TH_Square_Floor_Pattern/normal.Tex2D"
+size = 1398128
+mtime = 134337644997872070
+
+[[assets]]
+id = "01a1c351ff5f7b46afaf9133ace42e4b"
+type = "tex"
+path = "image/pbr/TH_Square_Floor_Pattern/roughness.Tex2D"
+file = "image/pbr/TH_Square_Floor_Pattern/roughness.Tex2D"
+size = 1398128
+mtime = 134176234067527790
+
+[[assets]]
+id = "01a1c351ff6078aa97b87512e0dec758"
+type = "tex"
+path = "image/seamless/eucalyptus-cross-versailles.Tex2D"
+file = "image/seamless/eucalyptus-cross-versailles.Tex2D"
+size = 87408
+mtime = 134097872444027229
+
+[[assets]]
+id = "01a1c351ff6078aa97b87512e0dec759"
+type = "tex"
+path = "image/seamless/pebbledash.Tex2D"
+file = "image/seamless/pebbledash.Tex2D"
+size = 87408
+mtime = 134097872446204258
+
+[[assets]]
+id = "01a1c351ff61711baa30f6dfff45fbf7"
+type = "tex"
+path = "image/seamless/plain-grey-sheer.Tex2D"
+file = "image/seamless/plain-grey-sheer.Tex2D"
+size = 87408
+mtime = 134097872448391570
+
+[[assets]]
+id = "01a1c351ff61711baa30f6dfff45fbf8"
+type = "tex"
+path = "image/seamless/tints-ashton-green-stretcher.Tex2D"
+file = "image/seamless/tints-ashton-green-stretcher.Tex2D"
+size = 87408
+mtime = 134097872450541144
+
+[[assets]]
+id = "01a1c351ff61711baa30f6dfff45fbf9"
+type = "tex"
+path = "image/seamless/worn-clay-cobble-in-desert-stretcher.Tex2D"
+file = "image/seamless/worn-clay-cobble-in-desert-stretcher.Tex2D"
+size = 87408
+mtime = 134097872452712525
+
+[[assets]]
+id = "01a1c351ff6274f5bd5c7b77d4d9b567"
+type = "tex"
+path = "image/terrain/Color.Tex2D"
+file = "image/terrain/Color.Tex2D"
+size = 1398128
+mtime = 134097872487335069
+
+[[assets]]
+id = "01a1c351ff6274f5bd5c7b77d4d9b568"
+type = "tex"
+path = "image/terrain/Height.Tex2D"
+file = "image/terrain/Height.Tex2D"
+size = 699080
+mtime = 134097872487631951
+
+[[assets]]
+id = "01a1c351ff6274f5bd5c7b77d4d9b569"
+type = "tex"
+path = "image/terrain/Lightmap.Tex2D"
+file = "image/terrain/Lightmap.Tex2D"
+size = 1398128
+mtime = 134097872522473766
+
+[[assets]]
+id = "01a1c351ff6274f5bd5c7b77d4d9b56a"
+type = "tex"
+path = "image/terrain/Normal.Tex2D"
+file = "image/terrain/Normal.Tex2D"
+size = 1398128
+mtime = 134337645010093906
+
+[[assets]]
+id = "01a1c351ff6274f5bd5c7b77d4d9b56b"
+type = "tex"
+path = "image/terrain/Specular.Tex2D"
+file = "image/terrain/Specular.Tex2D"
+size = 1398128
+mtime = 134097872590291047
+
+[[assets]]
+id = "01a1c351ff637e748312fe99b8a6ef26"
+type = "tex"
+path = "image/terrain/Tangent.Tex2D"
+file = "image/terrain/Tangent.Tex2D"
+size = 1398128
+mtime = 134097872623929011
+
+[[assets]]
+id = "01a1c351ff6470b0b5f0be26cd5fcd0f"
+type = "tex"
+path = "model/vulkan_logo/scene.StaticMesh/scene.image.0.Tex2D"
+file = "model/vulkan_logo/scene.StaticMesh/scene.image.0.Tex2D"
+size = 699088
+mtime = 134342255349613012
+
+[[assets]]
+id = "01a1c351ff6470b0b5f0be26cd5fcd10"
+type = "tex"
+path = "model/vulkan_logo/scene.StaticMesh/scene.image.1.MetallicRoughness.Tex2D"
+file = "model/vulkan_logo/scene.StaticMesh/scene.image.1.MetallicRoughness.Tex2D"
+size = 699088
+mtime = 134342255369018691
+
+[[assets]]
+id = "01a1c351ff6470b0b5f0be26cd5fcd11"
+type = "tex"
+path = "model/vulkan_logo/scene.StaticMesh/scene.image.2.Normal.Tex2D"
+file = "model/vulkan_logo/scene.StaticMesh/scene.image.2.Normal.Tex2D"
+size = 699088
+mtime = 134342255388128407
