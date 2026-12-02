@@ -1,0 +1,174 @@
+{
+    "boundsTable": [
+        {
+            "aabbMax": [
+                2.825260639190674,
+                2.713549852371216,
+                6.788815498352051
+            ],
+            "aabbMin": [
+                -2.825260639190674,
+                -2.713549852371216,
+                -0.5719583630561829
+            ],
+            "obbAxisX": [
+                1.7881393432617188e-07,
+                -0.0,
+                0.9999998211860657
+            ],
+            "obbAxisY": [
+                0.0,
+                -0.9999996423721313,
+                -0.0
+            ],
+            "obbAxisZ": [
+                0.9999998211860657,
+                0.0,
+                1.7881393432617188e-07
+            ],
+            "obbCenter": [
+                5.558301836572355e-07,
+                0.0,
+                3.1084272861480713
+            ],
+            "obbHalf": [
+                3.6803863048553467,
+                2.7135488986968994,
+                2.8252601623535156
+            ],
+            "sphere": [
+                0.001199025777168572,
+                -0.0009431845392100513,
+                1.205950379371643,
+                5.582865238189697
+            ]
+        },
+        {
+            "aabbMax": [
+                2.825260639190674,
+                2.713549852371216,
+                6.788815498352051
+            ],
+            "aabbMin": [
+                -2.825260639190674,
+                -2.713549852371216,
+                -0.5719583630561829
+            ],
+            "obbAxisX": [
+                1.7881393432617188e-07,
+                -0.0,
+                0.9999998211860657
+            ],
+            "obbAxisY": [
+                0.0,
+                -0.9999996423721313,
+                -0.0
+            ],
+            "obbAxisZ": [
+                0.9999998211860657,
+                0.0,
+                1.7881393432617188e-07
+            ],
+            "obbCenter": [
+                5.558301836572355e-07,
+                0.0,
+                3.1084272861480713
+            ],
+            "obbHalf": [
+                3.6803863048553467,
+                2.7135488986968994,
+                2.8252601623535156
+            ],
+            "sphere": [
+                0.001199025777168572,
+                -0.0009431845392100513,
+                1.205950379371643,
+                5.582865238189697
+            ]
+        }
+    ],
+    "geometries": [
+        {
+            "file": "Roof_Tower_RoundTiles.0.geometry",
+            "index": 0
+        },
+        {
+            "file": "Roof_Tower_RoundTiles.1.geometry",
+            "index": 1
+        },
+        {
+            "file": "Roof_Tower_RoundTiles.2.geometry",
+            "index": 2
+        },
+        {
+            "file": "Roof_Tower_RoundTiles.3.geometry",
+            "index": 3
+        }
+    ],
+    "materials": [
+        {
+            "file": "Roof_Tower_RoundTiles.0.MI_WoodTrim.material",
+            "index": 0
+        },
+        {
+            "file": "Roof_Tower_RoundTiles.1.MI_RockTrim.material",
+            "index": 1
+        },
+        {
+            "file": "Roof_Tower_RoundTiles.2.MI_RoundTiles.material",
+            "index": 2
+        },
+        {
+            "file": "Roof_Tower_RoundTiles.3.MI_MetalOrnaments.material",
+            "index": 3
+        }
+    ],
+    "modelBoundsIndex": 1,
+    "modelNameIndex": 0,
+    "nameTable": [
+        "Scene",
+        "Roof_Tower_RoundTiles"
+    ],
+    "nodes": [
+        {
+            "boundsIndex": 0,
+            "index": 0,
+            "nameIndex": 1,
+            "primitives": [
+                0,
+                1,
+                2,
+                3
+            ]
+        }
+    ],
+    "primitives": [
+        {
+            "file": "Roof_Tower_RoundTiles.0.geometry",
+            "geometry": 0,
+            "index": 0,
+            "material": 0
+        },
+        {
+            "file": "Roof_Tower_RoundTiles.1.geometry",
+            "geometry": 1,
+            "index": 1,
+            "material": 1
+        },
+        {
+            "file": "Roof_Tower_RoundTiles.2.geometry",
+            "geometry": 2,
+            "index": 2,
+            "material": 2
+        },
+        {
+            "file": "Roof_Tower_RoundTiles.3.geometry",
+            "geometry": 3,
+            "index": 3,
+            "material": 3
+        }
+    ],
+    "rootNodes": [
+        0
+    ]
+}
