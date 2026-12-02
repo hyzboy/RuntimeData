@@ -132,56 +132,56 @@ id = "01a1c351ff307bdea43480f89a5ff8f5"
 type = "geo"
 path = "DamagedHelmet.StaticMesh/DamagedHelmet"
 file = "DamagedHelmet.StaticMesh/DamagedHelmet.geometry"
-size = 447742
-mtime = 134384542553022240
+size = 590576
+mtime = 134406858494357603
 
 [[assets]]
 id = "01a1c351ff3375f5bcde81410be1710d"
 type = "geo"
 path = "FlightHelmet.StaticMesh/FlightHelmet.0"
 file = "FlightHelmet.StaticMesh/FlightHelmet.0.geometry"
-size = 424966
-mtime = 134384543093574371
+size = 567948
+mtime = 134406858902224961
 
 [[assets]]
 id = "01a1c351ff3375f5bcde81410be1710e"
 type = "geo"
 path = "FlightHelmet.StaticMesh/FlightHelmet.1"
 file = "FlightHelmet.StaticMesh/FlightHelmet.1.geometry"
-size = 535930
-mtime = 134384543093634546
+size = 716806
+mtime = 134406858903399912
 
 [[assets]]
 id = "01a1c351ff3375f5bcde81410be1710f"
 type = "geo"
 path = "FlightHelmet.StaticMesh/FlightHelmet.2"
 file = "FlightHelmet.StaticMesh/FlightHelmet.2.geometry"
-size = 182110
-mtime = 134384543093659696
+size = 241472
+mtime = 134406858903825070
 
 [[assets]]
 id = "01a1c351ff3375f5bcde81410be17110"
 type = "geo"
 path = "FlightHelmet.StaticMesh/FlightHelmet.3"
 file = "FlightHelmet.StaticMesh/FlightHelmet.3.geometry"
-size = 486910
-mtime = 134384543093720187
+size = 644492
+mtime = 134406858904884067
 
 [[assets]]
 id = "01a1c351ff347bbcbe07730398c2bf23"
 type = "geo"
 path = "FlightHelmet.StaticMesh/FlightHelmet.4"
 file = "FlightHelmet.StaticMesh/FlightHelmet.4.geometry"
-size = 488674
-mtime = 134384543093775415
+size = 650468
+mtime = 134406858906024101
 
 [[assets]]
 id = "01a1c351ff347bbcbe07730398c2bf24"
 type = "geo"
 path = "FlightHelmet.StaticMesh/FlightHelmet.5"
 file = "FlightHelmet.StaticMesh/FlightHelmet.5.geometry"
-size = 16990
-mtime = 134384543093790452
+size = 22780
+mtime = 134406858906084093
 
 [[assets]]
 id = "01a1b0e7e1f67f6e9ac9c08ac1657219"
