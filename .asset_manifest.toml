@@ -521,16 +521,37 @@ id = "01a1c351ff637e748312fe99b8a6ef29"
 type = "geo"
 path = "model/MedievalVillage/Balcony_Cross_Corner"
 file = "model/MedievalVillage/Balcony_Cross_Corner.geometry"
-size = 49470
-mtime = 134047691834326876
+size = 16712
+mtime = 134406860316626050
 
 [[assets]]
 id = "01a1c351ff637e748312fe99b8a6ef2a"
 type = "geo"
-path = "model/MedievalVillage/Roof_Tower_RoundTiles"
-file = "model/MedievalVillage/Roof_Tower_RoundTiles.geometry"
-size = 845439
-mtime = 134047699526349920
+path = "model/MedievalVillage/Roof_Tower_RoundTiles.0"
+file = "model/MedievalVillage/Roof_Tower_RoundTiles.0.geometry"
+size = 42841
+mtime = 134406860317433276
+[[assets]]
+id = "01a1c351ff637e748312fe99b8a6ef21"
+type = "geo"
+path = "model/MedievalVillage/Roof_Tower_RoundTiles.1"
+file = "model/MedievalVillage/Roof_Tower_RoundTiles.1.geometry"
+size = 3669
+mtime = 134406860317453269
+[[assets]]
+id = "01a1c351ff637e748312fe99b8a6ef22"
+type = "geo"
+path = "model/MedievalVillage/Roof_Tower_RoundTiles.2"
+file = "model/MedievalVillage/Roof_Tower_RoundTiles.2.geometry"
+size = 132053
+mtime = 134406860317663275
+[[assets]]
+id = "01a1c351ff637e748312fe99b8a6ef23"
+type = "geo"
+path = "model/MedievalVillage/Roof_Tower_RoundTiles.3"
+file = "model/MedievalVillage/Roof_Tower_RoundTiles.3.geometry"
+size = 11699
+mtime = 134406860317703277
 
 [[assets]]
 id = "01a1c351ff6470b0b5f0be26cd5fcd0e"
