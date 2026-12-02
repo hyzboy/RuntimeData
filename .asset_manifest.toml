@@ -12,120 +12,120 @@ id = "01a1c351ff1c75fcabcf99e84fa27699"
 type = "geo"
 path = "ABeautifulGame.StaticMesh/ABeautifulGame.0"
 file = "ABeautifulGame.StaticMesh/ABeautifulGame.0.geometry"
-size = 1010986
-mtime = 134384539414775918
+size = 1346192
+mtime = 134406859585422088
 
 [[assets]]
 id = "01a1c351ff1c75fcabcf99e84fa2769a"
 type = "geo"
 path = "ABeautifulGame.StaticMesh/ABeautifulGame.1"
 file = "ABeautifulGame.StaticMesh/ABeautifulGame.1.geometry"
-size = 1010986
-mtime = 134384539414868420
+size = 1346192
+mtime = 134406859587750193
 
 [[assets]]
 id = "01a1c351ff1c75fcabcf99e84fa2769b"
 type = "geo"
 path = "ABeautifulGame.StaticMesh/ABeautifulGame.10"
 file = "ABeautifulGame.StaticMesh/ABeautifulGame.10.geometry"
-size = 813730
-mtime = 134384539415865307
+size = 1083588
+mtime = 134406859606655768
 
 [[assets]]
 id = "01a1c351ff1d7bf5a2250a6bed9ba692"
 type = "geo"
 path = "ABeautifulGame.StaticMesh/ABeautifulGame.11"
 file = "ABeautifulGame.StaticMesh/ABeautifulGame.11.geometry"
-size = 250348
-mtime = 134384539415865307
+size = 334290
+mtime = 134406859607230786
 
 [[assets]]
 id = "01a1c351ff1d7bf5a2250a6bed9ba693"
 type = "geo"
 path = "ABeautifulGame.StaticMesh/ABeautifulGame.12"
 file = "ABeautifulGame.StaticMesh/ABeautifulGame.12.geometry"
-size = 250348
-mtime = 134384539415865307
+size = 334290
+mtime = 134406859607805054
 
 [[assets]]
 id = "01a1c351ff1d7bf5a2250a6bed9ba694"
 type = "geo"
 path = "ABeautifulGame.StaticMesh/ABeautifulGame.13"
 file = "ABeautifulGame.StaticMesh/ABeautifulGame.13.geometry"
-size = 1660006
-mtime = 134384539416088030
+size = 2210776
+mtime = 134406859611896355
 
 [[assets]]
 id = "01a1c351ff1d7bf5a2250a6bed9ba695"
 type = "geo"
 path = "ABeautifulGame.StaticMesh/ABeautifulGame.14"
 file = "ABeautifulGame.StaticMesh/ABeautifulGame.14.geometry"
-size = 1660006
-mtime = 134384539416238481
+size = 2210776
+mtime = 134406859616020161
 
 [[assets]]
 id = "01a1c351ff1e7beb9d8e3f7e67a8e718"
 type = "geo"
 path = "ABeautifulGame.StaticMesh/ABeautifulGame.2"
 file = "ABeautifulGame.StaticMesh/ABeautifulGame.2.geometry"
-size = 790546
-mtime = 134384539414965668
+size = 1054224
+mtime = 134406859589591525
 
 [[assets]]
 id = "01a1c351ff1e7beb9d8e3f7e67a8e719"
 type = "geo"
 path = "ABeautifulGame.StaticMesh/ABeautifulGame.3"
 file = "ABeautifulGame.StaticMesh/ABeautifulGame.3.geometry"
-size = 790546
-mtime = 134384539414992722
+size = 1054224
+mtime = 134406859591461939
 
 [[assets]]
 id = "01a1c351ff1e7beb9d8e3f7e67a8e71a"
 type = "geo"
 path = "ABeautifulGame.StaticMesh/ABeautifulGame.4"
 file = "ABeautifulGame.StaticMesh/ABeautifulGame.4.geometry"
-size = 3182902
-mtime = 134384539415467473
+size = 4214720
+mtime = 134406859597688132
 
 [[assets]]
 id = "01a1c351ff1f7d8eb16c0ed8b4d8f8aa"
 type = "geo"
 path = "ABeautifulGame.StaticMesh/ABeautifulGame.5"
 file = "ABeautifulGame.StaticMesh/ABeautifulGame.5.geometry"
-size = 47902
-mtime = 134384539415467473
+size = 64172
+mtime = 134406859597808127
 
 [[assets]]
 id = "01a1c351ff1f7d8eb16c0ed8b4d8f8ab"
 type = "geo"
 path = "ABeautifulGame.StaticMesh/ABeautifulGame.6"
 file = "ABeautifulGame.StaticMesh/ABeautifulGame.6.geometry"
-size = 1034320
-mtime = 134384539415567355
+size = 1381138
+mtime = 134406859600440944
 
 [[assets]]
 id = "01a1c351ff207d33a081b04a07269878"
 type = "geo"
 path = "ABeautifulGame.StaticMesh/ABeautifulGame.7"
 file = "ABeautifulGame.StaticMesh/ABeautifulGame.7.geometry"
-size = 47902
-mtime = 134384539415567355
+size = 64172
+mtime = 134406859600560945
 
 [[assets]]
 id = "01a1c351ff207d33a081b04a07269879"
 type = "geo"
 path = "ABeautifulGame.StaticMesh/ABeautifulGame.8"
 file = "ABeautifulGame.StaticMesh/ABeautifulGame.8.geometry"
-size = 1034320
-mtime = 134384539415663964
+size = 1381138
+mtime = 134406859603136980
 
 [[assets]]
 id = "01a1c351ff217202a5c6eaa06adfc7fd"
 type = "geo"
 path = "ABeautifulGame.StaticMesh/ABeautifulGame.9"
 file = "ABeautifulGame.StaticMesh/ABeautifulGame.9.geometry"
-size = 813730
-mtime = 134384539415763756
+size = 1083588
+mtime = 134406859604888910
 
 [[assets]]
 id = "01a1c351ff307bdea43480f89a5ff8f5"
@@ -537,8 +537,8 @@ id = "01a1c351ff6470b0b5f0be26cd5fcd0e"
 type = "geo"
 path = "model/vulkan_logo/scene.StaticMesh/scene"
 file = "model/vulkan_logo/scene.StaticMesh/scene.geometry"
-size = 244366
-mtime = 134342255330629259
+size = 322134
+mtime = 134406859823847570
 
 [[assets]]
 id = "01a1b0e7e1f67f6e9ac9c08ac1657216"
