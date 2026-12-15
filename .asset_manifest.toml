@@ -10,176 +10,176 @@ updated_at = 1794278293
 [[assets]]
 id = "01a1c351ff1c75fcabcf99e84fa27699"
 type = "geo"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.0"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.0.geometry"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.0"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.0.geometry"
 size = 1346193
 mtime = 134406862824374475
 
 [[assets]]
 id = "01a1c351ff1c75fcabcf99e84fa2769a"
 type = "geo"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.1"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.1.geometry"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.1"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.1.geometry"
 size = 1346193
 mtime = 134406862826714525
 
 [[assets]]
 id = "01a1c351ff1c75fcabcf99e84fa2769b"
 type = "geo"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.10"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.10.geometry"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.10"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.10.geometry"
 size = 1083589
 mtime = 134406862845775650
 
 [[assets]]
 id = "01a1c351ff1d7bf5a2250a6bed9ba692"
 type = "geo"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.11"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.11.geometry"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.11"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.11.geometry"
 size = 334291
 mtime = 134406862846348150
 
 [[assets]]
 id = "01a1c351ff1d7bf5a2250a6bed9ba693"
 type = "geo"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.12"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.12.geometry"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.12"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.12.geometry"
 size = 334291
 mtime = 134406862846909564
 
 [[assets]]
 id = "01a1c351ff1d7bf5a2250a6bed9ba694"
 type = "geo"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.13"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.13.geometry"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.13"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.13.geometry"
 size = 2210777
 mtime = 134406862850930473
 
 [[assets]]
 id = "01a1c351ff1d7bf5a2250a6bed9ba695"
 type = "geo"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.14"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.14.geometry"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.14"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.14.geometry"
 size = 2210777
 mtime = 134406862855007927
 
 [[assets]]
 id = "01a1c351ff1e7beb9d8e3f7e67a8e718"
 type = "geo"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.2"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.2.geometry"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.2"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.2.geometry"
 size = 1054225
 mtime = 134406862828574563
 
 [[assets]]
 id = "01a1c351ff1e7beb9d8e3f7e67a8e719"
 type = "geo"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.3"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.3.geometry"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.3"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.3.geometry"
 size = 1054225
 mtime = 134406862830388796
 
 [[assets]]
 id = "01a1c351ff1e7beb9d8e3f7e67a8e71a"
 type = "geo"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.4"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.4.geometry"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.4"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.4.geometry"
 size = 4214721
 mtime = 134406862836634878
 
 [[assets]]
 id = "01a1c351ff1f7d8eb16c0ed8b4d8f8aa"
 type = "geo"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.5"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.5.geometry"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.5"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.5.geometry"
 size = 64173
 mtime = 134406862836764877
 
 [[assets]]
 id = "01a1c351ff1f7d8eb16c0ed8b4d8f8ab"
 type = "geo"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.6"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.6.geometry"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.6"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.6.geometry"
 size = 1381139
 mtime = 134406862839403151
 
 [[assets]]
 id = "01a1c351ff207d33a081b04a07269878"
 type = "geo"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.7"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.7.geometry"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.7"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.7.geometry"
 size = 64173
 mtime = 134406862839523157
 
 [[assets]]
 id = "01a1c351ff207d33a081b04a07269879"
 type = "geo"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.8"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.8.geometry"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.8"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.8.geometry"
 size = 1381139
 mtime = 134406862842294619
 
 [[assets]]
 id = "01a1c351ff217202a5c6eaa06adfc7fd"
 type = "geo"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.9"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.9.geometry"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.9"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.9.geometry"
 size = 1083589
 mtime = 134406862844042593
 
 [[assets]]
 id = "01a1c351ff307bdea43480f89a5ff8f5"
 type = "geo"
-path = "DamagedHelmet.StaticMesh/DamagedHelmet"
-file = "DamagedHelmet.StaticMesh/DamagedHelmet.geometry"
+path = "DamagedHelmet.ModelAsset/DamagedHelmet"
+file = "DamagedHelmet.ModelAsset/DamagedHelmet.geometry"
 size = 590577
 mtime = 134406862689404474
 
 [[assets]]
 id = "01a1c351ff3375f5bcde81410be1710d"
 type = "geo"
-path = "FlightHelmet.StaticMesh/FlightHelmet.0"
-file = "FlightHelmet.StaticMesh/FlightHelmet.0.geometry"
+path = "FlightHelmet.ModelAsset/FlightHelmet.0"
+file = "FlightHelmet.ModelAsset/FlightHelmet.0.geometry"
 size = 567949
 mtime = 134406862693632552
 
 [[assets]]
 id = "01a1c351ff3375f5bcde81410be1710e"
 type = "geo"
-path = "FlightHelmet.StaticMesh/FlightHelmet.1"
-file = "FlightHelmet.StaticMesh/FlightHelmet.1.geometry"
+path = "FlightHelmet.ModelAsset/FlightHelmet.1"
+file = "FlightHelmet.ModelAsset/FlightHelmet.1.geometry"
 size = 716807
 mtime = 134406862694798056
 
 [[assets]]
 id = "01a1c351ff3375f5bcde81410be1710f"
 type = "geo"
-path = "FlightHelmet.StaticMesh/FlightHelmet.2"
-file = "FlightHelmet.StaticMesh/FlightHelmet.2.geometry"
+path = "FlightHelmet.ModelAsset/FlightHelmet.2"
+file = "FlightHelmet.ModelAsset/FlightHelmet.2.geometry"
 size = 241473
 mtime = 134406862695208067
 
 [[assets]]
 id = "01a1c351ff3375f5bcde81410be17110"
 type = "geo"
-path = "FlightHelmet.StaticMesh/FlightHelmet.3"
-file = "FlightHelmet.StaticMesh/FlightHelmet.3.geometry"
+path = "FlightHelmet.ModelAsset/FlightHelmet.3"
+file = "FlightHelmet.ModelAsset/FlightHelmet.3.geometry"
 size = 644493
 mtime = 134406862696266897
 
 [[assets]]
 id = "01a1c351ff347bbcbe07730398c2bf23"
 type = "geo"
-path = "FlightHelmet.StaticMesh/FlightHelmet.4"
-file = "FlightHelmet.StaticMesh/FlightHelmet.4.geometry"
+path = "FlightHelmet.ModelAsset/FlightHelmet.4"
+file = "FlightHelmet.ModelAsset/FlightHelmet.4.geometry"
 size = 650469
 mtime = 134406862697426924
 
 [[assets]]
 id = "01a1c351ff347bbcbe07730398c2bf24"
 type = "geo"
-path = "FlightHelmet.StaticMesh/FlightHelmet.5"
-file = "FlightHelmet.StaticMesh/FlightHelmet.5.geometry"
+path = "FlightHelmet.ModelAsset/FlightHelmet.5"
+file = "FlightHelmet.ModelAsset/FlightHelmet.5.geometry"
 size = 22781
 mtime = 134406862697485736
 
@@ -556,16 +556,16 @@ mtime = 134406862946628709
 [[assets]]
 id = "01a1c351ff6470b0b5f0be26cd5fcd0e"
 type = "geo"
-path = "model/vulkan_logo/scene.StaticMesh/scene"
-file = "model/vulkan_logo/scene.StaticMesh/scene.geometry"
+path = "model/vulkan_logo/scene.ModelAsset/scene"
+file = "model/vulkan_logo/scene.ModelAsset/scene.geometry"
 size = 322135
 mtime = 134406862896130154
 
 [[assets]]
 id = "01a1b0e7e1f67f6e9ac9c08ac1657216"
 type = "model"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.model"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.model"
 size = 14410269
 mtime = 134384542552608425
 hash = "8b9d3371de5db4a28893cdafe6691f19"
@@ -573,8 +573,8 @@ hash = "8b9d3371de5db4a28893cdafe6691f19"
 [[assets]]
 id = "01a1b0e7e1f67f6e9ac9c08ac1657217"
 type = "model"
-path = "DamagedHelmet.StaticMesh/DamagedHelmet"
-file = "DamagedHelmet.StaticMesh/DamagedHelmet.model"
+path = "DamagedHelmet.ModelAsset/DamagedHelmet"
+file = "DamagedHelmet.ModelAsset/DamagedHelmet.model"
 size = 448565
 mtime = 134384543093091612
 hash = "39c4ff5a871133c9fd9f44f4603c0334"
@@ -582,8 +582,8 @@ hash = "39c4ff5a871133c9fd9f44f4603c0334"
 [[assets]]
 id = "01a1b0e7e1f67f6e9ac9c08ac1657218"
 type = "model"
-path = "FlightHelmet.StaticMesh/FlightHelmet"
-file = "FlightHelmet.StaticMesh/FlightHelmet.model"
+path = "FlightHelmet.ModelAsset/FlightHelmet"
+file = "FlightHelmet.ModelAsset/FlightHelmet.model"
 size = 2137813
 mtime = 134384544450113200
 hash = "af64cfc3c4ca2c1cb0ae31c32ac1deb7"
@@ -591,32 +591,32 @@ hash = "af64cfc3c4ca2c1cb0ae31c32ac1deb7"
 [[assets]]
 id = "01a1c351ff29788e9e597fa7e4fe038e"
 type = "mtldata"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.material_data.toml"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.material_data.toml"
 size = 1559
 mtime = 134384539414667090
 
 [[assets]]
 id = "01a1c351ff307bdea43480f89a5ff8f4"
 type = "mtldata"
-path = "ABeautifulGame.StaticMesh/load_model"
-file = "ABeautifulGame.StaticMesh/load_model.material_data.toml"
+path = "ABeautifulGame.ModelAsset/load_model"
+file = "ABeautifulGame.ModelAsset/load_model.material_data.toml"
 size = 931
 mtime = 134384582246867092
 
 [[assets]]
 id = "01a1c351ff3170a5a81f3c98ec194875"
 type = "mtldata"
-path = "DamagedHelmet.StaticMesh/DamagedHelmet"
-file = "DamagedHelmet.StaticMesh/DamagedHelmet.material_data.toml"
+path = "DamagedHelmet.ModelAsset/DamagedHelmet"
+file = "DamagedHelmet.ModelAsset/DamagedHelmet.material_data.toml"
 size = 236
 mtime = 134384542552945251
 
 [[assets]]
 id = "01a1c351ff3871f28a8b016fca81606d"
 type = "mtldata"
-path = "FlightHelmet.StaticMesh/FlightHelmet"
-file = "FlightHelmet.StaticMesh/FlightHelmet.material_data.toml"
+path = "FlightHelmet.ModelAsset/FlightHelmet"
+file = "FlightHelmet.ModelAsset/FlightHelmet.material_data.toml"
 size = 705
 mtime = 134384543093523347
 
@@ -639,608 +639,608 @@ mtime = 134378457863908566
 [[assets]]
 id = "01a1c351ff2b778098558ab6fae0e0af"
 type = "rcp"
-path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Bishop_Black"
-file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Bishop_Black.recipe.toml"
+path = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Bishop_Black"
+file = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Bishop_Black.recipe.toml"
 size = 463
 mtime = 134384539414667090
 
 [[assets]]
 id = "01a1c351ff2b778098558ab6fae0e0b0"
 type = "rcp"
-path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Bishop_White"
-file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Bishop_White.recipe.toml"
+path = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Bishop_White"
+file = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Bishop_White.recipe.toml"
 size = 453
 mtime = 134384539414667090
 
 [[assets]]
 id = "01a1c351ff2c70febec727373100e6a3"
 type = "rcp"
-path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Castle_Black"
-file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Castle_Black.recipe.toml"
+path = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Castle_Black"
+file = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Castle_Black.recipe.toml"
 size = 465
 mtime = 134384539414636707
 
 [[assets]]
 id = "01a1c351ff2c70febec727373100e6a4"
 type = "rcp"
-path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Castle_White"
-file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Castle_White.recipe.toml"
+path = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Castle_White"
+file = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Castle_White.recipe.toml"
 size = 466
 mtime = 134384539414636707
 
 [[assets]]
 id = "01a1c351ff2c70febec727373100e6a5"
 type = "rcp"
-path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Chessboard"
-file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Chessboard.recipe.toml"
+path = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Chessboard"
+file = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Chessboard.recipe.toml"
 size = 461
 mtime = 134384539414636707
 
 [[assets]]
 id = "01a1c351ff2d73548835349274f48124"
 type = "rcp"
-path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.King_Black"
-file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.King_Black.recipe.toml"
+path = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.King_Black"
+file = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.King_Black.recipe.toml"
 size = 458
 mtime = 134384539414636707
 
 [[assets]]
 id = "01a1c351ff2d73548835349274f48125"
 type = "rcp"
-path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.King_White"
-file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.King_White.recipe.toml"
+path = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.King_White"
+file = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.King_White.recipe.toml"
 size = 460
 mtime = 134384539414636707
 
 [[assets]]
 id = "01a1c351ff2d73548835349274f48126"
 type = "rcp"
-path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Knight_Black"
-file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Knight_Black.recipe.toml"
+path = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Knight_Black"
+file = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Knight_Black.recipe.toml"
 size = 466
 mtime = 134384539414636707
 
 [[assets]]
 id = "01a1c351ff2d73548835349274f48127"
 type = "rcp"
-path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Knight_White"
-file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Knight_White.recipe.toml"
+path = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Knight_White"
+file = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Knight_White.recipe.toml"
 size = 466
 mtime = 134384539414636707
 
 [[assets]]
 id = "01a1c351ff2e7b2d9c3a7adfeca21ea1"
 type = "rcp"
-path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Pawn_Body_Black"
-file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Pawn_Body_Black.recipe.toml"
+path = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Pawn_Body_Black"
+file = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Pawn_Body_Black.recipe.toml"
 size = 471
 mtime = 134384539414636707
 
 [[assets]]
 id = "01a1c351ff2e7b2d9c3a7adfeca21ea2"
 type = "rcp"
-path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Pawn_Body_White"
-file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Pawn_Body_White.recipe.toml"
+path = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Pawn_Body_White"
+file = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Pawn_Body_White.recipe.toml"
 size = 471
 mtime = 134384539414636707
 
 [[assets]]
 id = "01a1c351ff2f79fc9bef586fba9262be"
 type = "rcp"
-path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Pawn_Top_Black"
-file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Pawn_Top_Black.recipe.toml"
+path = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Pawn_Top_Black"
+file = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Pawn_Top_Black.recipe.toml"
 size = 365
 mtime = 134384539414636707
 
 [[assets]]
 id = "01a1c351ff2f79fc9bef586fba9262bf"
 type = "rcp"
-path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Pawn_Top_White"
-file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Pawn_Top_White.recipe.toml"
+path = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Pawn_Top_White"
+file = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Pawn_Top_White.recipe.toml"
 size = 365
 mtime = 134384539414636707
 
 [[assets]]
 id = "01a1c351ff2f79fc9bef586fba9262c0"
 type = "rcp"
-path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Queen_Black"
-file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Queen_Black.recipe.toml"
+path = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Queen_Black"
+file = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Queen_Black.recipe.toml"
 size = 463
 mtime = 134384539414636707
 
 [[assets]]
 id = "01a1c351ff307bdea43480f89a5ff8f3"
 type = "rcp"
-path = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Queen_White"
-file = "ABeautifulGame.StaticMesh/GLTF.ABeautifulGame.Queen_White.recipe.toml"
+path = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Queen_White"
+file = "ABeautifulGame.ModelAsset/GLTF.ABeautifulGame.Queen_White.recipe.toml"
 size = 463
 mtime = 134384539414636707
 
 [[assets]]
 id = "01a1c351ff327c0b96a667bb20707528"
 type = "rcp"
-path = "DamagedHelmet.StaticMesh/GLTF.DamagedHelmet.Material_MR"
-file = "DamagedHelmet.StaticMesh/GLTF.DamagedHelmet.Material_MR.recipe.toml"
+path = "DamagedHelmet.ModelAsset/GLTF.DamagedHelmet.Material_MR"
+file = "DamagedHelmet.ModelAsset/GLTF.DamagedHelmet.Material_MR.recipe.toml"
 size = 791
 mtime = 134384654756155705
 
 [[assets]]
 id = "01a1c351ff3871f28a8b016fca81606e"
 type = "rcp"
-path = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.GlassPlasticMat"
-file = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.GlassPlasticMat.recipe.toml"
+path = "FlightHelmet.ModelAsset/GLTF.FlightHelmet.GlassPlasticMat"
+file = "FlightHelmet.ModelAsset/GLTF.FlightHelmet.GlassPlasticMat.recipe.toml"
 size = 460
 mtime = 134384543093523347
 
 [[assets]]
 id = "01a1c351ff397967b2515a61f20840cd"
 type = "rcp"
-path = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.HoseMat"
-file = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.HoseMat.recipe.toml"
+path = "FlightHelmet.ModelAsset/GLTF.FlightHelmet.HoseMat"
+file = "FlightHelmet.ModelAsset/GLTF.FlightHelmet.HoseMat.recipe.toml"
 size = 437
 mtime = 134384543093523347
 
 [[assets]]
 id = "01a1c351ff397967b2515a61f20840ce"
 type = "rcp"
-path = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.LeatherPartsMat"
-file = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.LeatherPartsMat.recipe.toml"
+path = "FlightHelmet.ModelAsset/GLTF.FlightHelmet.LeatherPartsMat"
+file = "FlightHelmet.ModelAsset/GLTF.FlightHelmet.LeatherPartsMat.recipe.toml"
 size = 462
 mtime = 134384543093523347
 
 [[assets]]
 id = "01a1c351ff397967b2515a61f20840cf"
 type = "rcp"
-path = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.LensesMat"
-file = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.LensesMat.recipe.toml"
+path = "FlightHelmet.ModelAsset/GLTF.FlightHelmet.LensesMat"
+file = "FlightHelmet.ModelAsset/GLTF.FlightHelmet.LensesMat.recipe.toml"
 size = 451
 mtime = 134384543093523347
 
 [[assets]]
 id = "01a1c351ff397967b2515a61f20840d0"
 type = "rcp"
-path = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.MetalPartsMat"
-file = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.MetalPartsMat.recipe.toml"
+path = "FlightHelmet.ModelAsset/GLTF.FlightHelmet.MetalPartsMat"
+file = "FlightHelmet.ModelAsset/GLTF.FlightHelmet.MetalPartsMat.recipe.toml"
 size = 456
 mtime = 134384543093523347
 
 [[assets]]
 id = "01a1c351ff3a714c94efdfabf52ebe88"
 type = "rcp"
-path = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.RubberWoodMat"
-file = "FlightHelmet.StaticMesh/GLTF.FlightHelmet.RubberWoodMat.recipe.toml"
+path = "FlightHelmet.ModelAsset/GLTF.FlightHelmet.RubberWoodMat"
+file = "FlightHelmet.ModelAsset/GLTF.FlightHelmet.RubberWoodMat.recipe.toml"
 size = 449
 mtime = 134384543093523347
 
 [[assets]]
 id = "01a1c351ff217202a5c6eaa06adfc7fe"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.0.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.0.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.0.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.0.Tex2D"
 size = 5592432
 mtime = 134384539545865533
 
 [[assets]]
 id = "01a1c351ff217202a5c6eaa06adfc7ff"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.1.Normal.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.1.Normal.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.1.Normal.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.1.Normal.Tex2D"
 size = 5592432
 mtime = 134384539548467782
 
 [[assets]]
 id = "01a1c351ff217202a5c6eaa06adfc800"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.10.Normal.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.10.Normal.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.10.Normal.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.10.Normal.Tex2D"
 size = 5592432
 mtime = 134384540348179598
 
 [[assets]]
 id = "01a1c351ff227aa58b1842a62bf2b914"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.11.MetallicRoughness.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.11.MetallicRoughness.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.11.MetallicRoughness.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.11.MetallicRoughness.Tex2D"
 size = 5592432
 mtime = 134384540481865968
 
 [[assets]]
 id = "01a1c351ff227aa58b1842a62bf2b915"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.12.BaseColor.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.12.BaseColor.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.12.BaseColor.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.12.BaseColor.Tex2D"
 size = 5592432
 mtime = 134384540610965783
 
 [[assets]]
 id = "01a1c351ff227aa58b1842a62bf2b916"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.13.Normal.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.13.Normal.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.13.Normal.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.13.Normal.Tex2D"
 size = 5592432
 mtime = 134384540613727263
 
 [[assets]]
 id = "01a1c351ff237f4fb23c48f7077fdf30"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.14.MetallicRoughness.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.14.MetallicRoughness.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.14.MetallicRoughness.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.14.MetallicRoughness.Tex2D"
 size = 5592432
 mtime = 134384540745675082
 
 [[assets]]
 id = "01a1c351ff237f4fb23c48f7077fdf31"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.15.BaseColor.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.15.BaseColor.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.15.BaseColor.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.15.BaseColor.Tex2D"
 size = 5592432
 mtime = 134384540888494092
 
 [[assets]]
 id = "01a1c351ff237f4fb23c48f7077fdf32"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.16.Normal.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.16.Normal.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.16.Normal.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.16.Normal.Tex2D"
 size = 5592432
 mtime = 134384540891250899
 
 [[assets]]
 id = "01a1c351ff237f4fb23c48f7077fdf33"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.17.MetallicRoughness.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.17.MetallicRoughness.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.17.MetallicRoughness.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.17.MetallicRoughness.Tex2D"
 size = 5592432
 mtime = 134384541033129766
 
 [[assets]]
 id = "01a1c351ff237f4fb23c48f7077fdf34"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.18.BaseColor.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.18.BaseColor.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.18.BaseColor.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.18.BaseColor.Tex2D"
 size = 5592432
 mtime = 134384541166794178
 
 [[assets]]
 id = "01a1c351ff2478eabe7193469f469859"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.19.Normal.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.19.Normal.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.19.Normal.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.19.Normal.Tex2D"
 size = 5592432
 mtime = 134384541169161240
 
 [[assets]]
 id = "01a1c351ff2478eabe7193469f46985a"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.2.MetallicRoughness.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.2.MetallicRoughness.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.2.MetallicRoughness.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.2.MetallicRoughness.Tex2D"
 size = 5592432
 mtime = 134384539680265373
 
 [[assets]]
 id = "01a1c351ff2478eabe7193469f46985b"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.20.MetallicRoughness.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.20.MetallicRoughness.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.20.MetallicRoughness.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.20.MetallicRoughness.Tex2D"
 size = 5592432
 mtime = 134384541309164548
 
 [[assets]]
 id = "01a1c351ff2478eabe7193469f46985c"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.21.Normal.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.21.Normal.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.21.Normal.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.21.Normal.Tex2D"
 size = 5592432
 mtime = 134384541311847801
 
 [[assets]]
 id = "01a1c351ff2575f88b00a19680efdf34"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.22.MetallicRoughness.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.22.MetallicRoughness.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.22.MetallicRoughness.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.22.MetallicRoughness.Tex2D"
 size = 5592432
 mtime = 134384541449038307
 
 [[assets]]
 id = "01a1c351ff2575f88b00a19680efdf35"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.23.BaseColor.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.23.BaseColor.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.23.BaseColor.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.23.BaseColor.Tex2D"
 size = 5592432
 mtime = 134384541583974757
 
 [[assets]]
 id = "01a1c351ff2575f88b00a19680efdf36"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.24.BaseColor.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.24.BaseColor.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.24.BaseColor.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.24.BaseColor.Tex2D"
 size = 5592432
 mtime = 134384541723326713
 
 [[assets]]
 id = "01a1c351ff2575f88b00a19680efdf37"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.25.BaseColor.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.25.BaseColor.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.25.BaseColor.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.25.BaseColor.Tex2D"
 size = 5592432
 mtime = 134384541856476639
 
 [[assets]]
 id = "01a1c351ff2575f88b00a19680efdf38"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.26.Normal.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.26.Normal.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.26.Normal.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.26.Normal.Tex2D"
 size = 5592432
 mtime = 134384541859105064
 
 [[assets]]
 id = "01a1c351ff2672d992f46e50fe642f00"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.27.MetallicRoughness.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.27.MetallicRoughness.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.27.MetallicRoughness.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.27.MetallicRoughness.Tex2D"
 size = 5592432
 mtime = 134384541998993783
 
 [[assets]]
 id = "01a1c351ff2672d992f46e50fe642f01"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.28.BaseColor.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.28.BaseColor.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.28.BaseColor.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.28.BaseColor.Tex2D"
 size = 5592432
 mtime = 134384542132606263
 
 [[assets]]
 id = "01a1c351ff2672d992f46e50fe642f02"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.29.BaseColor.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.29.BaseColor.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.29.BaseColor.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.29.BaseColor.Tex2D"
 size = 5592432
 mtime = 134384542267247896
 
 [[assets]]
 id = "01a1c351ff2672d992f46e50fe642f03"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.3.BaseColor.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.3.BaseColor.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.3.BaseColor.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.3.BaseColor.Tex2D"
 size = 5592432
 mtime = 134384539810186879
 
 [[assets]]
 id = "01a1c351ff277fdda2824415990051dc"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.30.Normal.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.30.Normal.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.30.Normal.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.30.Normal.Tex2D"
 size = 5592432
 mtime = 134384542269774683
 
 [[assets]]
 id = "01a1c351ff277fdda2824415990051dd"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.31.MetallicRoughness.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.31.MetallicRoughness.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.31.MetallicRoughness.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.31.MetallicRoughness.Tex2D"
 size = 5592432
 mtime = 134384542409706398
 
 [[assets]]
 id = "01a1c351ff277fdda2824415990051de"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.32.BaseColor.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.32.BaseColor.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.32.BaseColor.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.32.BaseColor.Tex2D"
 size = 5592432
 mtime = 134384542544774477
 
 [[assets]]
 id = "01a1c351ff277fdda2824415990051df"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.4.Normal.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.4.Normal.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.4.Normal.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.4.Normal.Tex2D"
 size = 5592432
 mtime = 134384539813183538
 
 [[assets]]
 id = "01a1c351ff287be7a340c64b9299a216"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.5.MetallicRoughness.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.5.MetallicRoughness.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.5.MetallicRoughness.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.5.MetallicRoughness.Tex2D"
 size = 5592432
 mtime = 134384539944264168
 
 [[assets]]
 id = "01a1c351ff287be7a340c64b9299a217"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.6.BaseColor.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.6.BaseColor.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.6.BaseColor.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.6.BaseColor.Tex2D"
 size = 5592432
 mtime = 134384540073610847
 
 [[assets]]
 id = "01a1c351ff287be7a340c64b9299a218"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.7.Normal.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.7.Normal.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.7.Normal.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.7.Normal.Tex2D"
 size = 5592432
 mtime = 134384540076209014
 
 [[assets]]
 id = "01a1c351ff287be7a340c64b9299a219"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.8.MetallicRoughness.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.8.MetallicRoughness.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.8.MetallicRoughness.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.8.MetallicRoughness.Tex2D"
 size = 5592432
 mtime = 134384540208514904
 
 [[assets]]
 id = "01a1c351ff29788e9e597fa7e4fe038d"
 type = "tex"
-path = "ABeautifulGame.StaticMesh/ABeautifulGame.image.9.BaseColor.Tex2D"
-file = "ABeautifulGame.StaticMesh/ABeautifulGame.image.9.BaseColor.Tex2D"
+path = "ABeautifulGame.ModelAsset/ABeautifulGame.image.9.BaseColor.Tex2D"
+file = "ABeautifulGame.ModelAsset/ABeautifulGame.image.9.BaseColor.Tex2D"
 size = 5592432
 mtime = 134384540345525255
 
 [[assets]]
 id = "01a1c351ff327c0b96a667bb20707527"
 type = "tex"
-path = "DamagedHelmet.StaticMesh/DamagedHelmet.ORM.Tex2D"
-file = "DamagedHelmet.StaticMesh/DamagedHelmet.ORM.Tex2D"
+path = "DamagedHelmet.ModelAsset/DamagedHelmet.ORM.Tex2D"
+file = "DamagedHelmet.ModelAsset/DamagedHelmet.ORM.Tex2D"
 size = 5592432
 mtime = 134384654673920994
 
 [[assets]]
 id = "01a1c351ff307bdea43480f89a5ff8f6"
 type = "tex"
-path = "DamagedHelmet.StaticMesh/DamagedHelmet.image.0.Tex2D"
-file = "DamagedHelmet.StaticMesh/DamagedHelmet.image.0.Tex2D"
+path = "DamagedHelmet.ModelAsset/DamagedHelmet.image.0.Tex2D"
+file = "DamagedHelmet.ModelAsset/DamagedHelmet.image.0.Tex2D"
 size = 5592432
 mtime = 134384542687304515
 
 [[assets]]
 id = "01a1c351ff3170a5a81f3c98ec194871"
 type = "tex"
-path = "DamagedHelmet.StaticMesh/DamagedHelmet.image.1.MetallicRoughness.Tex2D"
-file = "DamagedHelmet.StaticMesh/DamagedHelmet.image.1.MetallicRoughness.Tex2D"
+path = "DamagedHelmet.ModelAsset/DamagedHelmet.image.1.MetallicRoughness.Tex2D"
+file = "DamagedHelmet.ModelAsset/DamagedHelmet.image.1.MetallicRoughness.Tex2D"
 size = 5592432
 mtime = 134384542832963773
 
 [[assets]]
 id = "01a1c351ff3170a5a81f3c98ec194872"
 type = "tex"
-path = "DamagedHelmet.StaticMesh/DamagedHelmet.image.2.Emissive.Tex2D"
-file = "DamagedHelmet.StaticMesh/DamagedHelmet.image.2.Emissive.Tex2D"
+path = "DamagedHelmet.ModelAsset/DamagedHelmet.image.2.Emissive.Tex2D"
+file = "DamagedHelmet.ModelAsset/DamagedHelmet.image.2.Emissive.Tex2D"
 size = 5592432
 mtime = 134384542961619389
 
 [[assets]]
 id = "01a1c351ff3170a5a81f3c98ec194873"
 type = "tex"
-path = "DamagedHelmet.StaticMesh/DamagedHelmet.image.3.Occlusion.Tex2D"
-file = "DamagedHelmet.StaticMesh/DamagedHelmet.image.3.Occlusion.Tex2D"
+path = "DamagedHelmet.ModelAsset/DamagedHelmet.image.3.Occlusion.Tex2D"
+file = "DamagedHelmet.ModelAsset/DamagedHelmet.image.3.Occlusion.Tex2D"
 size = 5592432
 mtime = 134384543090619046
 
 [[assets]]
 id = "01a1c351ff3170a5a81f3c98ec194874"
 type = "tex"
-path = "DamagedHelmet.StaticMesh/DamagedHelmet.image.4.Normal.Tex2D"
-file = "DamagedHelmet.StaticMesh/DamagedHelmet.image.4.Normal.Tex2D"
+path = "DamagedHelmet.ModelAsset/DamagedHelmet.image.4.Normal.Tex2D"
+file = "DamagedHelmet.ModelAsset/DamagedHelmet.image.4.Normal.Tex2D"
 size = 5592432
 mtime = 134384543092904667
 
 [[assets]]
 id = "01a1c351ff347bbcbe07730398c2bf25"
 type = "tex"
-path = "FlightHelmet.StaticMesh/FlightHelmet.image.0.Tex2D"
-file = "FlightHelmet.StaticMesh/FlightHelmet.image.0.Tex2D"
+path = "FlightHelmet.ModelAsset/FlightHelmet.image.0.Tex2D"
+file = "FlightHelmet.ModelAsset/FlightHelmet.image.0.Tex2D"
 size = 5592432
 mtime = 134384543229806451
 
 [[assets]]
 id = "01a1c351ff347bbcbe07730398c2bf26"
 type = "tex"
-path = "FlightHelmet.StaticMesh/FlightHelmet.image.1.MetallicRoughness.Tex2D"
-file = "FlightHelmet.StaticMesh/FlightHelmet.image.1.MetallicRoughness.Tex2D"
+path = "FlightHelmet.ModelAsset/FlightHelmet.image.1.MetallicRoughness.Tex2D"
+file = "FlightHelmet.ModelAsset/FlightHelmet.image.1.MetallicRoughness.Tex2D"
 size = 5592432
 mtime = 134384543386436302
 
 [[assets]]
 id = "01a1c351ff3574afbd166bd7529c205f"
 type = "tex"
-path = "FlightHelmet.StaticMesh/FlightHelmet.image.10.MetallicRoughness.Tex2D"
-file = "FlightHelmet.StaticMesh/FlightHelmet.image.10.MetallicRoughness.Tex2D"
+path = "FlightHelmet.ModelAsset/FlightHelmet.image.10.MetallicRoughness.Tex2D"
+file = "FlightHelmet.ModelAsset/FlightHelmet.image.10.MetallicRoughness.Tex2D"
 size = 5592432
 mtime = 134384544243432397
 
 [[assets]]
 id = "01a1c351ff3574afbd166bd7529c2060"
 type = "tex"
-path = "FlightHelmet.StaticMesh/FlightHelmet.image.11.BaseColor.Tex2D"
-file = "FlightHelmet.StaticMesh/FlightHelmet.image.11.BaseColor.Tex2D"
+path = "FlightHelmet.ModelAsset/FlightHelmet.image.11.BaseColor.Tex2D"
+file = "FlightHelmet.ModelAsset/FlightHelmet.image.11.BaseColor.Tex2D"
 size = 5592432
 mtime = 134384544377090372
 
 [[assets]]
 id = "01a1c351ff3574afbd166bd7529c2061"
 type = "tex"
-path = "FlightHelmet.StaticMesh/FlightHelmet.image.12.Normal.Tex2D"
-file = "FlightHelmet.StaticMesh/FlightHelmet.image.12.Normal.Tex2D"
+path = "FlightHelmet.ModelAsset/FlightHelmet.image.12.Normal.Tex2D"
+file = "FlightHelmet.ModelAsset/FlightHelmet.image.12.Normal.Tex2D"
 size = 1398128
 mtime = 134384544377932196
 
 [[assets]]
 id = "01a1c351ff3574afbd166bd7529c2062"
 type = "tex"
-path = "FlightHelmet.StaticMesh/FlightHelmet.image.13.MetallicRoughness.Tex2D"
-file = "FlightHelmet.StaticMesh/FlightHelmet.image.13.MetallicRoughness.Tex2D"
+path = "FlightHelmet.ModelAsset/FlightHelmet.image.13.MetallicRoughness.Tex2D"
+file = "FlightHelmet.ModelAsset/FlightHelmet.image.13.MetallicRoughness.Tex2D"
 size = 1398128
 mtime = 134384544415104974
 
 [[assets]]
 id = "01a1c351ff3574afbd166bd7529c2063"
 type = "tex"
-path = "FlightHelmet.StaticMesh/FlightHelmet.image.14.BaseColor.Tex2D"
-file = "FlightHelmet.StaticMesh/FlightHelmet.image.14.BaseColor.Tex2D"
+path = "FlightHelmet.ModelAsset/FlightHelmet.image.14.BaseColor.Tex2D"
+file = "FlightHelmet.ModelAsset/FlightHelmet.image.14.BaseColor.Tex2D"
 size = 1398128
 mtime = 134384544449543798
 
 [[assets]]
 id = "01a1c351ff3672a1ba653f11245b1004"
 type = "tex"
-path = "FlightHelmet.StaticMesh/FlightHelmet.image.2.BaseColor.Tex2D"
-file = "FlightHelmet.StaticMesh/FlightHelmet.image.2.BaseColor.Tex2D"
+path = "FlightHelmet.ModelAsset/FlightHelmet.image.2.BaseColor.Tex2D"
+file = "FlightHelmet.ModelAsset/FlightHelmet.image.2.BaseColor.Tex2D"
 size = 5592432
 mtime = 134384543524161729
 
 [[assets]]
 id = "01a1c351ff3672a1ba653f11245b1005"
 type = "tex"
-path = "FlightHelmet.StaticMesh/FlightHelmet.image.3.Normal.Tex2D"
-file = "FlightHelmet.StaticMesh/FlightHelmet.image.3.Normal.Tex2D"
+path = "FlightHelmet.ModelAsset/FlightHelmet.image.3.Normal.Tex2D"
+file = "FlightHelmet.ModelAsset/FlightHelmet.image.3.Normal.Tex2D"
 size = 5592432
 mtime = 134384543526859741
 
 [[assets]]
 id = "01a1c351ff3672a1ba653f11245b1006"
 type = "tex"
-path = "FlightHelmet.StaticMesh/FlightHelmet.image.4.MetallicRoughness.Tex2D"
-file = "FlightHelmet.StaticMesh/FlightHelmet.image.4.MetallicRoughness.Tex2D"
+path = "FlightHelmet.ModelAsset/FlightHelmet.image.4.MetallicRoughness.Tex2D"
+file = "FlightHelmet.ModelAsset/FlightHelmet.image.4.MetallicRoughness.Tex2D"
 size = 5592432
 mtime = 134384543677694103
 
 [[assets]]
 id = "01a1c351ff3672a1ba653f11245b1007"
 type = "tex"
-path = "FlightHelmet.StaticMesh/FlightHelmet.image.5.BaseColor.Tex2D"
-file = "FlightHelmet.StaticMesh/FlightHelmet.image.5.BaseColor.Tex2D"
+path = "FlightHelmet.ModelAsset/FlightHelmet.image.5.BaseColor.Tex2D"
+file = "FlightHelmet.ModelAsset/FlightHelmet.image.5.BaseColor.Tex2D"
 size = 5592432
 mtime = 134384543810576188
 
 [[assets]]
 id = "01a1c351ff377f1fa8bc8282730dfd99"
 type = "tex"
-path = "FlightHelmet.StaticMesh/FlightHelmet.image.6.Normal.Tex2D"
-file = "FlightHelmet.StaticMesh/FlightHelmet.image.6.Normal.Tex2D"
+path = "FlightHelmet.ModelAsset/FlightHelmet.image.6.Normal.Tex2D"
+file = "FlightHelmet.ModelAsset/FlightHelmet.image.6.Normal.Tex2D"
 size = 5592432
 mtime = 134384543813329190
 
 [[assets]]
 id = "01a1c351ff377f1fa8bc8282730dfd9a"
 type = "tex"
-path = "FlightHelmet.StaticMesh/FlightHelmet.image.7.MetallicRoughness.Tex2D"
-file = "FlightHelmet.StaticMesh/FlightHelmet.image.7.MetallicRoughness.Tex2D"
+path = "FlightHelmet.ModelAsset/FlightHelmet.image.7.MetallicRoughness.Tex2D"
+file = "FlightHelmet.ModelAsset/FlightHelmet.image.7.MetallicRoughness.Tex2D"
 size = 5592432
 mtime = 134384543952477751
 
 [[assets]]
 id = "01a1c351ff377f1fa8bc8282730dfd9b"
 type = "tex"
-path = "FlightHelmet.StaticMesh/FlightHelmet.image.8.BaseColor.Tex2D"
-file = "FlightHelmet.StaticMesh/FlightHelmet.image.8.BaseColor.Tex2D"
+path = "FlightHelmet.ModelAsset/FlightHelmet.image.8.BaseColor.Tex2D"
+file = "FlightHelmet.ModelAsset/FlightHelmet.image.8.BaseColor.Tex2D"
 size = 5592432
 mtime = 134384544087448355
 
 [[assets]]
 id = "01a1c351ff377f1fa8bc8282730dfd9c"
 type = "tex"
-path = "FlightHelmet.StaticMesh/FlightHelmet.image.9.Normal.Tex2D"
-file = "FlightHelmet.StaticMesh/FlightHelmet.image.9.Normal.Tex2D"
+path = "FlightHelmet.ModelAsset/FlightHelmet.image.9.Normal.Tex2D"
+file = "FlightHelmet.ModelAsset/FlightHelmet.image.9.Normal.Tex2D"
 size = 5592432
 mtime = 134384544090291304
 
@@ -2415,23 +2415,23 @@ mtime = 134097872623929011
 [[assets]]
 id = "01a1c351ff6470b0b5f0be26cd5fcd0f"
 type = "tex"
-path = "model/vulkan_logo/scene.StaticMesh/scene.image.0.Tex2D"
-file = "model/vulkan_logo/scene.StaticMesh/scene.image.0.Tex2D"
+path = "model/vulkan_logo/scene.ModelAsset/scene.image.0.Tex2D"
+file = "model/vulkan_logo/scene.ModelAsset/scene.image.0.Tex2D"
 size = 699088
 mtime = 134342255349613012
 
 [[assets]]
 id = "01a1c351ff6470b0b5f0be26cd5fcd10"
 type = "tex"
-path = "model/vulkan_logo/scene.StaticMesh/scene.image.1.MetallicRoughness.Tex2D"
-file = "model/vulkan_logo/scene.StaticMesh/scene.image.1.MetallicRoughness.Tex2D"
+path = "model/vulkan_logo/scene.ModelAsset/scene.image.1.MetallicRoughness.Tex2D"
+file = "model/vulkan_logo/scene.ModelAsset/scene.image.1.MetallicRoughness.Tex2D"
 size = 699088
 mtime = 134342255369018691
 
 [[assets]]
 id = "01a1c351ff6470b0b5f0be26cd5fcd11"
 type = "tex"
-path = "model/vulkan_logo/scene.StaticMesh/scene.image.2.Normal.Tex2D"
-file = "model/vulkan_logo/scene.StaticMesh/scene.image.2.Normal.Tex2D"
+path = "model/vulkan_logo/scene.ModelAsset/scene.image.2.Normal.Tex2D"
+file = "model/vulkan_logo/scene.ModelAsset/scene.image.2.Normal.Tex2D"
 size = 699088
 mtime = 134342255388128407

@@ -6,7 +6,7 @@
 schema = 1
 name = "vulkan_logo"
 type = "file"
-file = "model/vulkan_logo/scene.StaticMesh/scene.geometry"
+file = "model/vulkan_logo/scene.ModelAsset/scene.geometry"
 
 [vertex_format]
 normal = "VF_V2UN8"
